@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://finecompany98-design.github.io/finecanvas-art/sitemap.xml
