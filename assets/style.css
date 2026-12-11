@@ -232,3 +232,8 @@ label>span,legend{display:block;font-size:13px;font-weight:600;color:var(--muted
 @media(min-width:760px){.src-teaser a{flex-direction:row;align-items:flex-end;justify-content:space-between;padding:28px 32px}}
 
 @media(max-width:420px){.hd{gap:8px}.brand{gap:6px}.nav{gap:5px}.nav a{padding:7px 9px;font-size:12.5px}}
+
+/* ---------- 무료·비영리 안내 ---------- */
+.free-note{font-size:13px;color:var(--muted);line-height:1.6}
+.free-note.hero-free{display:inline-block;margin-top:14px;padding:5px 12px;border:1px solid var(--line);border-radius:99px;background:transparent;font-size:12.5px}
+.free-note.foot{margin-top:14px}
