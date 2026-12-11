@@ -84,6 +84,7 @@ label>span,legend{display:block;font-size:13px;font-weight:600;color:var(--muted
 .badge.type{background:var(--ink);color:var(--bg)}
 .badge.draft{background:transparent;border:1px dashed var(--muted);color:var(--muted)}
 .badge.need{background:var(--warn-bg);color:var(--warn)}
+.badge.ok{background:transparent;border:1px solid var(--line);color:var(--muted)}
 .badge.closed{background:var(--line);color:var(--muted)}
 .group-h{margin:18px 0 4px;font-size:14px;font-weight:700;color:var(--warn);display:flex;align-items:center;gap:10px}
 .group-h:after{content:'';flex:1;height:1px;background:var(--line2)}
