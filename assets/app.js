@@ -32,11 +32,13 @@ function card(it,unk){
   if(it.st==='closed')b+='<span class="badge closed">마감</span>';
   else if(ex)b+='<span class="badge closed">마감</span>';
   if(!it.rg.length&&!it.rn)b+='<span class="badge need">지역 확인 필요</span>';
+  else if(!it.rg.length&&it.rn)b+='<span class="badge ok">지역 제한 없음</span>';
   if(it.dl==null&&!ex){if(it.rl)b+='<span class="badge ok">상시 모집</span>';else b+='<span class="badge need">마감일 확인 필요</span>'}
   if(it.stale&&it.st!=='closed')b+='<span class="badge need">수집 확인 필요</span>';
   (unk||[]).forEach(function(k){if(UNK_LABEL[k])b+='<span class="badge need">'+UNK_LABEL[k]+'</span>'});
   var meta='';
   if(it.rg.length)meta+='<span><i>지역</i>'+esc(it.rg.map(function(k){return L.region[k]}).join(', '))+'</span>';
+  else if(it.rn)meta+='<span><i>지역</i>제한 없음</span>';
   var fd=it.fd.filter(function(k){return k!=='mixed'});
   if(fd.length)meta+='<span><i>장르</i>'+esc(fd.slice(0,3).map(function(k){return L.field[k]}).join(', ')+(fd.length>3?' 외 '+(fd.length-3):''))+'</span>';
   else if(it.fd.indexOf('mixed')>-1)meta+='<span><i>장르</i>복합·장르 무관</span>';
