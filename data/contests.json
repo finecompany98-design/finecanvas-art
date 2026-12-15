@@ -3,10 +3,10 @@
   "name": "파인캔버스 공모 찾기 공개 데이터",
   "description": "한국 미술 공모전·레지던시·지원사업·대관 공고 모음(무료·비영리). 파인캔버스가 공식 공고에서 모은 요약이다.",
   "site_url": "https://finecompany98-design.github.io/finecanvas-art/",
-  "generated_at": "2026-12-15T10:19:25+09:00",
+  "generated_at": "2026-12-15T12:14:40+09:00",
   "reference_date": "2026-12-15",
-  "latest_collection": "2026-12-12",
-  "item_count": 250,
+  "latest_collection": "2026-12-15",
+  "item_count": 255,
   "open_count": 3,
   "subset": "all(마감 공고 포함, 검증된 공고만)",
   "update_schedule": "매주 화·토 수집 후 약 13:00(KST)에 갱신",
@@ -196,7 +196,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236040",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9ba27ef09f.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -289,7 +289,7 @@
    "source_url": "https://www.ggcf.kr/boards/businessNotices/articles/21501",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/8dc620608c.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -369,7 +369,7 @@
    "source_url": "https://www.gokams.or.kr/02_apply/introduction_view.aspx?Idx=2830",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/40e755ab23.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -460,7 +460,7 @@
    "source_url": "https://www.gcfac.or.kr/board/noticeDetail?board_seq=9278",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/5077cfbc33.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -502,7 +502,7 @@
    "source_url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R\u0026bbIdx=9159",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/38d1c11771.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -764,7 +764,7 @@
    "source_url": "https://www.ifac.or.kr/artsSupProjects/supProjects/view.do?bbsSn=236038\u0026key=m2501143953255",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/af6bd1ed42.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -807,7 +807,7 @@
    "source_url": "https://www.mfac.or.kr/communication/notice_all_view.jsp?sc_b_code=BOARD_1207683401\u0026sc_type=1\u0026pk_seq=9181",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f421f33b75.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -849,7 +849,7 @@
    "source_url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R\u0026bbIdx=9161",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/7cf8c037e1.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -900,7 +900,7 @@
    "source_url": "https://www.gangnam.go.kr/office/gfac/board/gfac_notice/643/view.do?mid=gfac_notice",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/583d279e02.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -944,7 +944,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236055",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/93d1323404.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1082,7 +1082,7 @@
    "source_url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R\u0026bbIdx=9178",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/0c3fbd3ed2.html",
    "first_collected": "2026-09-19",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1124,7 +1124,7 @@
    "source_url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R\u0026bbIdx=9168",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/55e00ea956.html",
    "first_collected": "2026-09-15",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1215,7 +1215,7 @@
    "source_url": "https://www.gcf.or.kr/main/pst/view.do?pst_id=recruit\u0026pst_sn=5258",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/65a1e1d245.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1269,7 +1269,7 @@
    "source_url": "https://www.gfac.or.kr/site/main/archive/post/2026-관악아트페어-미술에-진심-3050-참여-예술인-모집-공고",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/c1b3981281.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1320,7 +1320,7 @@
    "source_url": "https://www.gjcf.or.kr/cf/Board/87326/detailView.do",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/7eb3f2bdee.html",
    "first_collected": "2026-09-22",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1371,7 +1371,7 @@
    "source_url": "https://dcaf.or.kr/web/board.do?menuIdx=375\u0026bbsIdx=19118",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/6c59f06d19.html",
    "first_collected": "2026-09-19",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1420,7 +1420,7 @@
    "source_url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R\u0026bbIdx=9135",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/69ff3171f4.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1531,7 +1531,7 @@
    "source_url": "https://www.hcf.or.kr/hcf/61?action=read\u0026action-value=af90461b4e4556908224be1244a03566",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/55117565e9.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1582,7 +1582,7 @@
    "source_url": "https://www.uctf.or.kr/board/bid/view/202411256304",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/498e362a03.html",
    "first_collected": "2026-09-22",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1628,7 +1628,7 @@
    "source_url": "https://www.dgfca.or.kr/article/NOTICE/detail/19529",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/967b57cda3.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1674,7 +1674,7 @@
    "source_url": "https://www.sjcf.or.kr/bbsctt/view.do?bbscttSn=2609010001\u0026key=2111060065",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ced0bdbae0.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1724,7 +1724,7 @@
    "source_url": "https://www.gjcf.or.kr/cf/Board/87276/detailView.do",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/11f7691323.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1765,7 +1765,7 @@
    "source_url": "https://www.gfac.or.kr/site/main/archive/post/관악강감찬축제-10주년-학술대회-지나봄-내다봄-콘텐츠-아이디어-및-포스터논문-공모-개최",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/1640e7d0e9.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1811,7 +1811,7 @@
    "source_url": "https://www.mfac.or.kr/communication/notice_all_view.jsp?sc_b_code=BOARD_1207683401\u0026sc_type=1\u0026pk_seq=9185",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/212846e382.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1921,7 +1921,7 @@
    "source_url": "https://www.sjcf.or.kr/bbsctt/view.do?bbscttSn=2608270001\u0026key=2111060065",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/8565407044.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2015,7 +2015,7 @@
    "source_url": "https://www.osan.go.kr/arts/bbs/view.do?mId=0601010000\u0026ptIdx=248\u0026bIdx=277313",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9281475681.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2059,7 +2059,7 @@
    "source_url": "https://www.jfac.kr/notification/notice/20471?page=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ab9f813245.html",
    "first_collected": "2026-09-26",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2103,7 +2103,7 @@
    "source_url": "https://www.jfac.kr/notification/notice/20416?page=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/a66a8895a9.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2168,7 +2168,7 @@
    "source_url": "https://www.cbfc.or.kr/home/sub.php?menukey=6441\u0026mod=view\u0026no=2404023",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f2105ac25d.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2265,7 +2265,7 @@
    "source_url": "https://www.uctf.or.kr/board/bid/view/202411223254",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/bba4c76906.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2365,7 +2365,7 @@
    "source_url": "https://www.cbfc.or.kr/home/sub.php?menukey=6441\u0026mod=view\u0026no=2432655",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/7c7bfbf177.html",
    "first_collected": "2026-09-26",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2462,7 +2462,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236068",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/408b7c0ad6.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2528,7 +2528,7 @@
    "source_url": "https://www.gunpocf.or.kr/cf/ntt/nttView/BBS001?bbsId=BBS001\u0026nttNo=4708",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/37667b15a3.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2574,7 +2574,7 @@
    "source_url": "https://www.gjcf.or.kr/cf/Board/87324/detailView.do",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f6e2ff5a46.html",
    "first_collected": "2026-09-19",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2618,7 +2618,7 @@
    "source_url": "https://www.gokams.or.kr/02_apply/introduction_view.aspx?Idx=2832",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/517a167451.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2711,7 +2711,7 @@
    "source_url": "https://www.jnfac.or.kr/art/board/62/17048",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/6967839bed.html",
    "first_collected": "2026-09-19",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2757,7 +2757,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236046",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/380758785e.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2809,7 +2809,7 @@
    "source_url": "https://www.swcf.or.kr/?p=95\u0026viewMode=view\u0026idx=113878",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4d4c853c7c.html",
    "first_collected": "2026-09-26",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2905,7 +2905,7 @@
    "source_url": "https://www.jfac.kr/notification/notice/20459?page=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/5b2979cdbe.html",
    "first_collected": "2026-09-15",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2990,7 +2990,7 @@
    "source_url": "https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_7\u0026wr_id=2247",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/c3708315dc.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3125,7 +3125,7 @@
    "source_url": "https://ayac.or.kr/base/board/read?boardManagementNo=1\u0026boardNo=6177\u0026menuLevel=2\u0026menuNo=19",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/3c3ef49f70.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3221,7 +3221,7 @@
    "source_url": "https://www.ggcf.kr/events/327",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f5af2f1867.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3273,7 +3273,7 @@
    "source_url": "https://www.gbcf.or.kr/load.asp?subPage=510.view\u0026cate=\u0026idx=1902\u0026searchValue=\u0026searchType=\u0026page=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ddd3431125.html",
    "first_collected": "2026-09-26",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3323,7 +3323,7 @@
    "source_url": "https://nowonarts.kr/channels/notice/posts/6469",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/940e8ddf1b.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3477,7 +3477,7 @@
    "source_url": "https://www.seochocf.or.kr/site/main/archive/post/2027년-서리풀청년아트갤러리-시각예술-전시기획-공모",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/eec21e0d2a.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3530,7 +3530,7 @@
    "source_url": "https://www.efac.or.kr/page08/sub01.php?type=view\u0026uid=5388",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/442313b66d.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3578,7 +3578,7 @@
    "source_url": "https://www.dgfca.or.kr/article/NOTICE/detail/19641",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/7fccec16bd.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3754,7 +3754,7 @@
    "source_url": "https://www.scas.kr/biz/detail/514",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/37fbe72caa.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3897,7 +3897,7 @@
    "source_url": "https://www.cbfc.or.kr/home/sub.php?menukey=6441\u0026mod=view\u0026no=2410661",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/55c1c101fe.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3990,7 +3990,7 @@
    "source_url": "https://www.naruart.or.kr/community/notice_view.php?idx=13239",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/5f1ae12cef.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4042,7 +4042,7 @@
    "source_url": "https://www.gbcf.or.kr/load.asp?subPage=510.view\u0026cate=\u0026idx=1912\u0026searchValue=\u0026searchType=\u0026page=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/5eb91f6dc5.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4180,7 +4180,7 @@
    "source_url": "https://www.scas.kr/biz/detail/516",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/55a3a84474.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4231,7 +4231,7 @@
    "source_url": "https://www.scas.kr/biz/detail/515",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9eb15b0023.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4370,7 +4370,7 @@
    "source_url": "https://bcf.or.kr/base/board/read?boardManagementNo=27\u0026boardNo=153153\u0026menuLevel=2\u0026menuNo=8",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/fe323955db.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4434,7 +4434,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236090",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d859dd7b6c.html",
    "first_collected": "2026-09-26",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4475,7 +4475,7 @@
    "source_url": "https://www.guriart.or.kr/cop/bbs/selectBoardArticle.do?bbsId=announcement_main\u0026nttId=5126\u0026pageIndex=1\u0026menuNo=050000\u0026subMenuNo=050200\u0026thirdMenuNo=",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/57fe81e6c6.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4526,7 +4526,7 @@
    "source_url": "https://www.dgfca.or.kr/article/NOTICE/detail/19646",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f70ede2778.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4566,7 +4566,7 @@
    "source_url": "https://www.ggcf.kr/events/338",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e32fd70b6c.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4611,7 +4611,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236133",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/00dbfc7667.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4668,6 +4668,68 @@
    "original_checked_on": null
   },
   {
+   "id": "65281fd4ae",
+   "title": "2026년 고양문화재단 고양시립 아람미술관 소장품 구입 공모 공고",
+   "organizer": "고양문화재단",
+   "type": "contest",
+   "type_label": "공모전",
+   "status": "closed",
+   "open_now": false,
+   "deadline": "2026-10-23",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-10-21",
+   "result_date": null,
+   "regions": [
+    "gyeonggi"
+   ],
+   "regions_ko": [
+    "경기"
+   ],
+   "region_scope": "either",
+   "region_status": "listed",
+   "genres": [
+    "painting",
+    "drawing",
+    "printmaking",
+    "sculpture",
+    "installation",
+    "photography",
+    "craft",
+    "media_art"
+   ],
+   "genres_ko": [
+    "회화",
+    "드로잉",
+    "판화",
+    "조각",
+    "설치",
+    "사진",
+    "공예",
+    "미디어아트"
+   ],
+   "applicant_types": [
+    "individual"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "소장품 구입(구입 총예산 50,000,000원, 구매가 제한 없음·작품가격평가위원회에서 조정 가능). 평면 30호~100호 미만·시리즈 최대 5점, 입체 각 1.5m·40kg 이내, 설치 1.5×1.5×1.5m·40kg 이내.",
+   "benefit_tags": [],
+   "summary": "고양시립 아람미술관이 회화·조각·사진·판화·서예·공예·설치·뉴미디어 작품을 구입하는 공모(총예산 5천만원). 접수 2026-10-21~10-23 이메일, 최종 선정 11-16~20 중. 접수 마감 경과.",
+   "source_url": "https://www.artgy.or.kr/CU/CU0101M.aspx?mode=V\u0026boardid=cs_notice\u0026code=3130\u0026depth=a\u0026page=1",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/65281fd4ae.html",
+   "first_collected": "2026-12-15",
+   "last_checked": "2026-12-15",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
    "id": "5c829df564",
    "title": "2027 서울문화재단 예술창작지원-A트랙",
    "organizer": "서울문화재단",
@@ -4713,7 +4775,7 @@
    "source_url": "https://www.scas.kr/biz/detail/495",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/5c829df564.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4761,7 +4823,7 @@
    "source_url": "https://www.scas.kr/biz/detail/496",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e014b75eac.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4811,7 +4873,7 @@
    "source_url": "https://www.scas.kr/biz/detail/497",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/31530c4f35.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4859,7 +4921,7 @@
    "source_url": "https://www.scas.kr/biz/detail/507",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/dc4c80f802.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4908,7 +4970,7 @@
    "source_url": "https://www.scas.kr/biz/detail/508",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/95dd5c010b.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -4960,7 +5022,7 @@
    "source_url": "https://www.scas.kr/biz/detail/504",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/2fccffe2bf.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5017,7 +5079,7 @@
    "source_url": "https://www.yicf.or.kr/cop/bbs/selectBoardArticle.do?bbsId=notice_main\u0026nttId=16936\u0026menuNo=null\u0026subMenuNo=null\u0026thirdMenuNo=null",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/c071e28faf.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5061,7 +5123,7 @@
    "source_url": "https://www.jfac.kr/notification/notice/20512",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/a82b674668.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5105,7 +5167,7 @@
    "source_url": "https://www.ydpcf.or.kr/postview.do?bid=1\u0026pid=2850",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/b602339d9b.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5146,7 +5208,7 @@
    "source_url": "https://www.pccf.or.kr/bbs/view.do?key=2603050021\u0026pstSn=2610090003",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e54f5028af.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5279,7 +5341,7 @@
    "source_url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R\u0026bbIdx=9213",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/14d2ed8243.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5323,7 +5385,7 @@
    "source_url": "https://www.sac.or.kr/site/main/board/sacnews/318845",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/207d1161ca.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5526,7 +5588,7 @@
    "source_url": "https://www.gdfac.or.kr/community/ko/notice/102403",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/fd655068fe.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5620,7 +5682,7 @@
    "source_url": "https://www.uctf.or.kr/board/bid/view/202411239195",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/c9a37618d3.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5667,7 +5729,7 @@
    "source_url": "https://artnuri.or.kr/crawler/info/view.do?key=2301170002\u0026docid=CRL3575\u0026seNo=001",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f9121a5a04.html",
    "first_collected": "2026-09-19",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5710,7 +5772,7 @@
    "source_url": "https://www.gunpocf.or.kr/cf/ntt/nttView/BBS001?bbsId=BBS001\u0026nttNo=4800",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4bef5366be.html",
    "first_collected": "2026-10-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5751,7 +5813,7 @@
    "source_url": "https://www.ydpcf.or.kr/postview.do?bid=1\u0026pid=2761",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/18079268c9.html",
    "first_collected": "2026-09-22",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5792,7 +5854,7 @@
    "source_url": "https://www.gmcf.or.kr/Community/Announcement/Details?articleId=233683",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4d2cb8d034.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -5879,7 +5941,7 @@
    "source_url": "https://dcaf.or.kr/web/board.do?menuIdx=375\u0026bbsIdx=18974",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/a0b5480acb.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6029,7 +6091,7 @@
    "source_url": "https://www.guroartsvalley.or.kr/user/board/boardDefaultView.do?boardId=13037\u0026index=3\u0026menuCode=mn011801",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/7983572433.html",
    "first_collected": "2026-09-29",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6072,7 +6134,7 @@
    "source_url": "https://ayac.or.kr/base/board/read?boardManagementNo=1\u0026boardNo=6167\u0026menuLevel=2\u0026menuNo=19",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/c94fd1681e.html",
    "first_collected": "2026-10-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6115,7 +6177,7 @@
    "source_url": "https://www.snart.or.kr/main/pst/view.do?pst_id=notice\u0026pst_sn=21253",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/49fbfa61a0.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6158,7 +6220,7 @@
    "source_url": "https://bcf.or.kr/base/board/read?boardManagementNo=25\u0026boardNo=153237\u0026menuLevel=2\u0026menuNo=86",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4a903746af.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6201,7 +6263,7 @@
    "source_url": "https://www.yicf.or.kr/cop/bbs/selectBoardArticle.do?bbsId=notice_main\u0026nttId=16926\u0026menuNo=null\u0026subMenuNo=null\u0026thirdMenuNo=null",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/982738a470.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6259,7 +6321,7 @@
    "source_url": "https://www.yeosu.go.kr/youthcenter/community/notice?idx=4159\u0026mode=view",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/fd5df555e5.html",
    "first_collected": "2026-10-24",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6352,7 +6414,7 @@
    "source_url": "https://jjcf.or.kr/main/inner.php?sMenu=F1100\u0026mode=view\u0026no=22896",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e6eb25083a.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6393,7 +6455,7 @@
    "source_url": "https://www.gcf.or.kr/main/pst/view.do?pst_id=recruit\u0026pst_sn=5500",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9c4851c423.html",
    "first_collected": "2026-10-24",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6444,7 +6506,7 @@
    "source_url": "http://eminwon.haeundae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB\u0026context=NTIS\u0026method=selectOfrNotAncmt\u0026methodnm=selectOfrNotAncmtRegst\u0026homepage_pbs_yn=Y\u0026subCheck=Y\u0026not_ancmt_se_code=01,04,05\u0026not_ancmt_mgt_no=54066",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/47d7c94dc1.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6579,7 +6641,7 @@
    "source_url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?menuNo=200104\u0026rcrtSn=235252\u0026viewTp=3",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/881a93e665.html",
    "first_collected": "2026-10-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6626,7 +6688,7 @@
    "source_url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?menuNo=200104\u0026rcrtSn=235251\u0026viewTp=3",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/3bbda997b8.html",
    "first_collected": "2026-10-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6673,7 +6735,7 @@
    "source_url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?menuNo=200104\u0026rcrtSn=235254\u0026viewTp=3",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/2295c4eb00.html",
    "first_collected": "2026-10-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6717,7 +6779,7 @@
    "source_url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?menuNo=200104\u0026rcrtSn=235253\u0026viewTp=3",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/2c796df19c.html",
    "first_collected": "2026-10-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6762,7 +6824,7 @@
    "source_url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?menuNo=200104\u0026rcrtSn=235312\u0026viewTp=3",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d7cf3e7c68.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6851,7 +6913,7 @@
    "source_url": "https://nowonarts.kr/channels/notice/posts/6492",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/3b7d6f7d25.html",
    "first_collected": "2026-10-27",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6897,7 +6959,7 @@
    "source_url": "https://www.jfac.kr/notification/notice/20128",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/dcf8182e6b.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6949,7 +7011,7 @@
    "source_url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?menuNo=200104\u0026rcrtSn=254918",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/10f219a26d.html",
    "first_collected": "2026-10-24",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -6998,7 +7060,7 @@
    "source_url": "https://www.cfac.or.kr/bbs/board.php?bo_table=biz\u0026wr_id=885",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/c81221c027.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7039,7 +7101,7 @@
    "source_url": "https://www.osan.go.kr/arts/bbs/view.do?mId=0601010000\u0026ptIdx=248\u0026bIdx=278011",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/866621fddc.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7148,7 +7210,7 @@
    "source_url": "https://www.hcf.or.kr/hcf/61?action=read\u0026action-value=9c18fdda5c6d545100939a90ef2ae2a9",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/dddd07055d.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7199,7 +7261,7 @@
    "source_url": "http://eminwon.saha.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB\u0026context=NTIS\u0026method=selectOfrNotAncmt\u0026methodnm=selectOfrNotAncmtRegst\u0026homepage_pbs_yn=Y\u0026subCheck=Y\u0026not_ancmt_se_code=01,04,05\u0026not_ancmt_mgt_no=45937",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/0faf90cd75.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7246,7 +7308,7 @@
    "source_url": "https://www.nyjcf.or.kr/www/23?action=read\u0026action-value=d4df3bd43851c5dab55a8d5a2bc0f1c3",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/12d663bdee.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7297,7 +7359,7 @@
    "source_url": "https://www.cccf.or.kr/home/program/business?id=12689\u0026pageIndex=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/bb1179c363.html",
    "first_collected": "2026-10-27",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7349,7 +7411,7 @@
    "source_url": "https://www.bpcf.or.kr/bpcf/bbs/BMSR00001/view.do?boardId=14047\u0026menuNo=200059\u0026gubunCd=BBS1_003\u0026searchCondition=\u0026searchKeyword=",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/1188102f48.html",
    "first_collected": "2026-10-31",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7396,7 +7458,7 @@
    "source_url": "https://www.bpcf.or.kr/bpcf/bbs/BMSR00001/view.do?boardId=14053\u0026menuNo=200059\u0026gubunCd=BBS1_001\u0026searchCondition=\u0026searchKeyword=",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/80c9263eee.html",
    "first_collected": "2026-10-31",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7447,7 +7509,7 @@
    "source_url": "https://www.gcf.or.kr/main/pst/view.do?pst_id=recruit\u0026pst_sn=5556",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/6ee8893ee8.html",
    "first_collected": "2026-10-31",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7495,7 +7557,7 @@
    "source_url": "https://www.cbfc.or.kr/home/sub.php?menukey=6441\u0026mod=view\u0026no=2468660",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/1fb0dac183.html",
    "first_collected": "2026-10-27",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7536,7 +7598,7 @@
    "source_url": "http://www.idfac.or.kr/bbs/board.php?bo_table=notice\u0026wr_id=476",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9bdb3319da.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7576,7 +7638,7 @@
    "source_url": "https://www.cccf.or.kr/home/program/edu_event?id=12684\u0026pageIndex=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/b487076a8a.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7620,7 +7682,7 @@
    "source_url": "https://www.gjcf.or.kr/cf/Board/87328/detailView.do",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f93753dd6f.html",
    "first_collected": "2026-09-26",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7759,7 +7821,7 @@
    "source_url": "https://www.bscf.or.kr/view.do?no=1010\u0026pbancSn=2447",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/cde59b5d81.html",
    "first_collected": "2026-11-07",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7800,7 +7862,7 @@
    "source_url": "https://www.hnart.or.kr/artcenter/selectBbsNttView.do?key=219\u0026bbsNo=1\u0026nttNo=7122",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/16759bc43e.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7843,7 +7905,7 @@
    "source_url": "https://yfac.kr/main/contents.do?proc_type=view\u0026a_num=48342159\u0026b_num=10069",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/56d786da8a.html",
    "first_collected": "2026-10-27",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7894,7 +7956,7 @@
    "source_url": "http://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB\u0026context=NTIS\u0026method=selectOfrNotAncmt\u0026methodnm=selectOfrNotAncmtRegst\u0026homepage_pbs_yn=Y\u0026subCheck=Y\u0026not_ancmt_se_code=01,04,05\u0026not_ancmt_mgt_no=75981",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/a85b770330.html",
    "first_collected": "2026-10-24",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7932,7 +7994,7 @@
    "source_url": "https://www.ansanart.com/lay1/bbs/S1T84C86/A/15/view.do?article_seq=570\u0026cpage=1\u0026rows=10\u0026condition=\u0026keyword=",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/474608bae2.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -7974,7 +8036,7 @@
    "source_url": "https://jjcf.or.kr/main/inner.php?sMenu=F1100\u0026mode=view\u0026no=22873",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ce31665faa.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8019,7 +8081,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236146",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/372c9fe2e4.html",
    "first_collected": "2026-10-31",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8068,7 +8130,7 @@
    "source_url": "https://www.ggcf.kr/boards/businessNotices/articles/21664",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/00e759efef.html",
    "first_collected": "2026-10-31",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8114,7 +8176,7 @@
    "source_url": "https://www.cacf.or.kr/site/board/index.php?table_nm=tbl_culture\u0026fn=view\u0026no=2026101316475185339",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/8a08b78d1b.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8155,7 +8217,7 @@
    "source_url": "https://www.gbcf.or.kr/load.asp?subPage=510.view\u0026cate=\u0026idx=1957\u0026searchValue=\u0026searchType=\u0026page=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f4265baf59.html",
    "first_collected": "2026-11-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8219,7 +8281,7 @@
    "source_url": "https://www.ggcf.kr/boards/businessNotices/articles/21654",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/fe2ede582c.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8330,7 +8392,7 @@
    "source_url": "http://eminwon.haeundae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB\u0026context=NTIS\u0026method=selectOfrNotAncmt\u0026methodnm=selectOfrNotAncmtRegst\u0026homepage_pbs_yn=Y\u0026subCheck=Y\u0026not_ancmt_se_code=01,04,05\u0026not_ancmt_mgt_no=54253",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/b6dea4ee74.html",
    "first_collected": "2026-11-07",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8371,7 +8433,7 @@
    "source_url": "https://www.dbfac.or.kr/front/board/boardContentsView.do?board_id=1\u0026contents_id=3d0fc79009004664804671602a30771e",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/75fd9ead14.html",
    "first_collected": "2026-11-07",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8468,7 +8530,7 @@
    "source_url": "https://www.cbfc.or.kr/home/sub.php?menukey=6441\u0026mod=view\u0026no=2467155",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/2ee7e36437.html",
    "first_collected": "2026-10-24",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8519,7 +8581,7 @@
    "source_url": "https://www.cbfc.or.kr/home/sub.php?menukey=6441\u0026mod=view\u0026no=2467257",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d14b46caaa.html",
    "first_collected": "2026-10-24",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8571,7 +8633,7 @@
    "source_url": "https://www.cacf.or.kr/site/board/index.php?table_nm=tbl_culture\u0026fn=view\u0026no=2026102215241281514",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/669c48499f.html",
    "first_collected": "2026-10-27",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8617,7 +8679,7 @@
    "source_url": "https://www.cfsc.or.kr/contents/open/open0102.asp?bseq=1\u0026cat=39\u0026yy=2026\u0026page=1\u0026mode=view\u0026aseq=4355",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/32b6dc660b.html",
    "first_collected": "2026-11-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8670,7 +8732,7 @@
    "source_url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R\u0026bbIdx=9218",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e73c0d30a8.html",
    "first_collected": "2026-10-24",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8715,7 +8777,7 @@
    "source_url": "https://www.yeongdo.go.kr/00000/00007/00008.web?amode=view\u0026gcode=1123\u0026idx=334652",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/c6026bbb27.html",
    "first_collected": "2026-11-14",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8762,7 +8824,7 @@
    "source_url": "https://www.jbct.or.kr/organ/site/menu/MENU_000000000000238?id=1625",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d1bb55f4bd.html",
    "first_collected": "2026-11-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8808,7 +8870,7 @@
    "source_url": "https://www.scas.kr/biz/detail/500",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/78a4d67648.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8903,7 +8965,7 @@
    "source_url": "https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_7\u0026wr_id=2261",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/dc651143e6.html",
    "first_collected": "2026-11-07",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8948,7 +9010,7 @@
    "source_url": "https://www.kofice.or.kr/www/bbs/view.do?bbsSn=55372\u0026mnucd=169\u0026scBbsMngSn=7",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f23d50924b.html",
    "first_collected": "2026-11-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -8996,7 +9058,7 @@
    "source_url": "https://www.hnart.or.kr/artcenter/selectBbsNttView.do?key=219\u0026bbsNo=1\u0026nttNo=7150",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/c08334fcba.html",
    "first_collected": "2026-11-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9040,7 +9102,7 @@
    "source_url": "https://dcaf.or.kr/web/board.do?menuIdx=375\u0026bbsIdx=18854",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ea52bd94f2.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9087,7 +9149,7 @@
    "source_url": "https://www.nyjcf.or.kr/www/23?action=read\u0026action-value=89d38b6274864898cedb980eacf6c57f",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/a2c1541627.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9136,7 +9198,7 @@
    "source_url": "https://www.scas.kr/biz/detail/522",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f5d8138874.html",
    "first_collected": "2026-11-07",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9185,7 +9247,7 @@
    "source_url": "https://www.scas.kr/biz/detail/521",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/373455a13a.html",
    "first_collected": "2026-11-07",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9226,7 +9288,7 @@
    "source_url": "https://www.pccf.or.kr/bbs/view.do?key=2603050021\u0026pstSn=2606290006",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/3fa5a06d0e.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9271,7 +9333,7 @@
    "source_url": "https://www.cwcf.or.kr/rental/rental_view.asp?BCATE=BD00021\u0026page=1\u0026idx=23978\u0026bidx=84",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/05d3900cbd.html",
    "first_collected": "2026-11-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9417,7 +9479,7 @@
    "source_url": "https://www.seogwipo.go.kr/info/news/notice.htm?act=view\u0026seq=155625184",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/dec98bb17c.html",
    "first_collected": "2026-10-27",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9458,7 +9520,7 @@
    "source_url": "https://www.hcf.or.kr/hcf/61?action=read\u0026action-value=9c0e80adfaac755fcc997591faf8e46d",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/6caa9b1160.html",
    "first_collected": "2026-10-31",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9501,7 +9563,7 @@
    "source_url": "https://www.uac.or.kr/newuac/community/community_11D.php?NUMBER=1525",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/696f241dbf.html",
    "first_collected": "2026-11-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9610,7 +9672,7 @@
    "source_url": "https://www.scas.kr/biz/detail/528",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/54fc4c01fd.html",
    "first_collected": "2026-11-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9662,7 +9724,7 @@
    "source_url": "https://www.bscf.or.kr/view.do?no=1010\u0026pbancSn=2453",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/6d73f8a95e.html",
    "first_collected": "2026-11-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9712,7 +9774,7 @@
    "source_url": "https://cjkcm.org/sub.php?code=99\u0026mode=view\u0026no=577",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/abf790b5b2.html",
    "first_collected": "2026-11-07",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9795,7 +9857,7 @@
    "source_url": "https://www.ansanart.com/lay1/bbs/S1T84C86/A/15/view.do?article_seq=189\u0026cpage=1\u0026rows=10\u0026condition=\u0026keyword=",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/8dba9da751.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9841,7 +9903,7 @@
    "source_url": "https://www.bscf.or.kr/view.do?pageIndex=1\u0026pgMode=show\u0026no=1010\u0026siteId=SITE003\u0026pbancSn=2256",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/59d263ce27.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9934,7 +9996,7 @@
    "source_url": "https://www.jbct.or.kr/bizNotice_infoView.php?id=2346",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9a1cd3275f.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -9977,7 +10039,7 @@
    "source_url": "https://www.bpcf.or.kr/bpcf/bbs/BMSR00001/view.do?boardId=14172\u0026menuNo=200059\u0026gubunCd=BBS1_001\u0026searchCondition=\u0026searchKeyword=",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/28cd316e5d.html",
    "first_collected": "2026-11-21",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10026,7 +10088,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236204",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/2213c1a331.html",
    "first_collected": "2026-11-21",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10073,7 +10135,7 @@
    "source_url": "https://www.ddmac.or.kr/sub04/sub03.php?type=view\u0026uid=9707",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/36cc8eab33.html",
    "first_collected": "2026-11-28",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10126,7 +10188,7 @@
    "source_url": "https://www.bscf.or.kr/view.do?no=1010\u0026pbancSn=2450",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/5c46e026d9.html",
    "first_collected": "2026-11-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10177,7 +10239,7 @@
    "source_url": "https://www.gongjucf.or.kr/gongjucf/board/read?boardManagementNo=72\u0026boardNo=17410",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/1c8cd4aaa5.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10222,7 +10284,7 @@
    "source_url": "https://dcaf.or.kr/web/board.do?menuIdx=375\u0026bbsIdx=19179",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d2e7c46fe5.html",
    "first_collected": "2026-11-07",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10329,7 +10391,7 @@
    "source_url": "https://www.kdac.or.kr/board/read?boardManagementNo=29\u0026boardNo=4496\u0026level=2\u0026menuNo=45",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e4accb86f3.html",
    "first_collected": "2026-11-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10372,7 +10434,7 @@
    "source_url": "https://www.ysfac.or.kr/user/board/view.php?board_code=announcement\u0026sq=8260",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e09c7d8693.html",
    "first_collected": "2026-11-21",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10473,12 +10535,12 @@
    "source_url": "https://www.ggcf.kr/boards/businessNotices/articles/21707",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4258157612.html",
    "first_collected": "2026-11-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
   {
-   "id": "32efc0384b",
+   "id": "a62194f156",
    "title": "2027년 고양문화재단 전시장(어울림미술관, 갤러리누리) 정기 대관 공고",
    "organizer": "고양문화재단",
    "type": "rental",
@@ -10513,10 +10575,10 @@
     "exhibit"
    ],
    "summary": "어울림미술관 제1·2전시장, 갤러리누리 제1·2·3·5전시장 2027년 정기대관(대관기간 2027-03-02~12-31). 접수 2026-10-27 ~ 2026-12-05, 고양문화재단 통합대관시스템 온라인 신청, 심의 12-08~12-11, 결과 12월 중 예정.",
-   "source_url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?menuNo=200104\u0026rcrtSn=254646\u0026viewTp=3",
-   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/32efc0384b.html",
+   "source_url": "https://www.artgy.or.kr/CU/CU0101M.aspx?mode=V\u0026boardid=cs_notice\u0026code=3131\u0026depth=a\u0026page=1",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/a62194f156.html",
    "first_collected": "2026-11-10",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10563,7 +10625,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236221",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/3e49f4e8b7.html",
    "first_collected": "2026-12-01",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10660,7 +10722,7 @@
    "source_url": "https://www.bscf.or.kr/view.do?no=1010\u0026pbancSn=2465",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/0cf53b8498.html",
    "first_collected": "2026-12-01",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10705,7 +10767,7 @@
    "source_url": "https://www.kpipa.or.kr/p/g1_2/2203",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f78adb1ec7.html",
    "first_collected": "2026-11-28",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10758,7 +10820,7 @@
    "source_url": "https://www.dbfac.or.kr/front/board/boardContentsView.do?board_id=1\u0026contents_id=887702c2bdce4dc3a4c9ba9f2404f379",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9dfe32557c.html",
    "first_collected": "2026-11-24",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10801,7 +10863,7 @@
    "source_url": "https://www.gunpocf.or.kr/cf/ntt/nttView/BBS001?bbsId=BBS001\u0026nttNo=4716",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/c71a15708b.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10888,7 +10950,7 @@
    "source_url": "https://www.cccf.or.kr/home/program/business?id=12710\u0026pageIndex=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/25991fc48f.html",
    "first_collected": "2026-11-28",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10934,7 +10996,7 @@
    "source_url": "https://www.gjcf.or.kr/cf/Board/87420/detailView.do",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/712a2cb9de.html",
    "first_collected": "2026-12-01",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -10984,7 +11046,7 @@
    "source_url": "https://dcaf.or.kr/web/board.do?menuIdx=375\u0026bbsIdx=19202",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/8ba0e54057.html",
    "first_collected": "2026-11-24",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11034,7 +11096,7 @@
    "source_url": "https://www.bscf.or.kr/view.do?no=1010\u0026pbancSn=2457",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/41dd950b0f.html",
    "first_collected": "2026-11-21",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11079,7 +11141,7 @@
    "source_url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R\u0026thisPage=1\u0026bbIdx=9252\u0026brdCodeValue=",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/b517a995e6.html",
    "first_collected": "2026-11-14",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11131,7 +11193,7 @@
    "source_url": "https://bukgu.gwangju.kr/board.es?mid=a10201110000\u0026bid=0315\u0026act=view\u0026list_no=1254\u0026tag=\u0026nPage=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/5b0c3ab576.html",
    "first_collected": "2026-12-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11182,7 +11244,7 @@
    "source_url": "https://www.cbfc.or.kr/home/sub.php?menukey=6441\u0026mod=view\u0026no=2528174",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ef2b699e6e.html",
    "first_collected": "2026-12-05",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11237,7 +11299,146 @@
    "source_url": "https://www.uctf.or.kr/board/bid/view/202411337731",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/1bc9460d4b.html",
    "first_collected": "2026-12-01",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "07ac02a80f",
+   "title": "2027년 충무아트센터 갤러리 정기대관 모집 공고",
+   "organizer": "중구문화재단",
+   "type": "rental",
+   "type_label": "대관",
+   "status": "closed",
+   "open_now": false,
+   "deadline": "2026-12-13",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-11-16",
+   "result_date": "2026-12-28",
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "유료 갤러리 대관. 대관기간 2027년 5월~2028년 6월, 최소 7일(반입·전시·반출 포함). G1 390㎡ 1일 600,000원·G2 160㎡ 250,000원·G3 340㎡ 500,000원(VAT 별도).",
+   "benefit_tags": [
+    "exhibit"
+   ],
+   "summary": "충무아트센터 갤러리(G1·G2·G3) 2027년 5월~2028년 6월 정기대관 모집. 공고 2026-11-04, 접수 2026-11-16~12-13 이메일, 대관심의 12-21~23, 결과안내 12-28~31.",
+   "source_url": "https://www.caci.or.kr/community/notice/145009",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/07ac02a80f.html",
+   "first_collected": "2026-12-08",
+   "last_checked": "2026-12-15",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "ff01d6a285",
+   "title": "2027 공주문화예술촌 레지던시 입주작가 모집 공고",
+   "organizer": "공주문화관광재단",
+   "type": "residency",
+   "type_label": "레지던시",
+   "status": "closed",
+   "open_now": false,
+   "deadline": "2026-12-14",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-12-11",
+   "result_date": null,
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [
+    "mixed",
+    "curating",
+    "criticism"
+   ],
+   "genres_ko": [
+    "복합·장르 무관",
+    "기획·큐레이팅",
+    "비평"
+   ],
+   "applicant_types": [
+    "individual"
+   ],
+   "career": [],
+   "age_min": 19,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": "2026-12-03",
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "1인 1실 창작공간(실별 면적 상이, 숙박시설 없음)과 공용공간 제공, 창작지원 프로그램 참여 및 전시 지원, 전시재료비 지원. 창작공간별 관리비(전기세)는 입주작가 부담.",
+   "benefit_tags": [
+    "exhibit",
+    "studio"
+   ],
+   "summary": "공주문화예술촌(충남 공주시) 레지던시에 입주할 시각예술 전 분야 작가와 연구자(미술비평·이론가, 독립기획자) 8명 이내를 모집한다. 입주기간은 2027-02-01~2027-12-31(약 11개월)이며 접수는 2026-12-11~2026-12-14 16:00까지 온라인(웹하드)으로 받는다. 서류전형·면접(2026-12-21 예정)을 거쳐 2026-12-23…",
+   "source_url": "https://www.gongjucf.or.kr/gongjucf/board/read?boardManagementNo=72\u0026boardNo=17460",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ff01d6a285.html",
+   "first_collected": "2026-12-05",
+   "last_checked": "2026-12-15",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "9ea627b673",
+   "title": "2027년 안동문화예술의전당 상반기 정기대관 신청 공고",
+   "organizer": "경상북도 안동시 안동문화예술의전당",
+   "type": "rental",
+   "type_label": "대관",
+   "status": "closed",
+   "open_now": false,
+   "deadline": "2026-12-14",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-12-12",
+   "result_date": null,
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [],
+   "genres_ko": [],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "전시실(갤러리5·34·35) 및 공연장 정기대관(2027-01-01~06-30).",
+   "benefit_tags": [],
+   "summary": "안동문화예술의전당 전시실 갤러리5(189㎡)·갤러리34(250㎡)·갤러리35(444㎡)와 공연장의 2027-01-01~06-30 정기대관을 공고했다. 접수는 2026-12-12~12-14 방문·우편·이메일(공고문: 이메일 접수 (이메일 주소는 원문 참조)) 방식이며 운영자문위원회 심의 후 통보한다. 접수는 2026-12-14 18:00에 끝났다.",
+   "source_url": "https://www.andong.go.kr/arts/saeol/gosi/view.do?notAncmtMgtNo=65599\u0026isLinkage=Y\u0026mId=0503000000",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9ea627b673.html",
+   "first_collected": "2026-11-24",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11331,7 +11532,7 @@
    "source_url": "https://www.bscf.or.kr/view.do?pageIndex=1\u0026pgMode=show\u0026no=1010\u0026siteId=SITE003\u0026pbancSn=2194",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/b48b5155a4.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11379,7 +11580,7 @@
    "source_url": "https://www.jbct.or.kr/bizNotice_infoView.php?id=2352",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/92b653acdd.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11432,7 +11633,7 @@
    "source_url": "https://www.scas.kr/biz/detail/498",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/7c59bbfa40.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11525,7 +11726,7 @@
    "source_url": "https://www.jfac.kr/notification/notice/20420?page=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d874b54ac8.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11574,7 +11775,7 @@
    "source_url": "https://www.gjcf.or.kr/cf/Board/87130/detailView.do",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/2291689abe.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11620,7 +11821,7 @@
    "source_url": "https://www.gjcf.or.kr/cf/Board/87368/detailView.do",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e9d58531b0.html",
    "first_collected": "2026-11-14",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11666,7 +11867,7 @@
    "source_url": "https://www.gjcf.or.kr/cf/Board/87395/detailView.do",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4556ad0fdc.html",
    "first_collected": "2026-11-14",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11712,7 +11913,7 @@
    "source_url": "https://www.jbct.or.kr/bizNotice_infoView.php?id=2374",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/837cfe4664.html",
    "first_collected": "2026-10-27",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11756,7 +11957,7 @@
    "source_url": "https://www.jfac.kr/notification/notice/20481?page=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/5f490350f3.html",
    "first_collected": "2026-10-03",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11802,7 +12003,45 @@
    "source_url": "https://www.jfac.kr/notification/notice/20547",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/63c797ba4c.html",
    "first_collected": "2026-10-27",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "aef1e75e02",
+   "title": "2026년 문예회관 전시실 수시대관 접수 신청 안내",
+   "organizer": "제주특별자치도 문화예술진흥원",
+   "type": "rental",
+   "type_label": "대관",
+   "status": "closed",
+   "open_now": false,
+   "deadline": null,
+   "deadline_status": "needs_check",
+   "rolling": false,
+   "apply_start": "2026-11-17",
+   "result_date": null,
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [],
+   "genres_ko": [],
+   "applicant_types": [],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "제주문예회관 2·3전시실 시설 대관(2026-12-12~12-17, 수시대관 가능 건수 2건, 대관료 금액 원문 미기재)",
+   "benefit_tags": [],
+   "summary": "제주문예회관 전시실 수시대관 2건(2026-12-12~12-17, 2·3전시실, 기존 예정 전시 취소로 발생)을 선착순 전화 접수로 받는다. 신청은 2026-11-17 09:00부터이며 방문 접수는 불가하다. 신청 자격·대관료·제출서류는 공고에 적혀 있지 않다. 2026-11-17 09:00부터 전화 접수 시작(원문 변동 없음).",
+   "source_url": "https://www.jeju.go.kr/jejuculture/news/notice.htm?act=view\u0026seq=2041512",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/aef1e75e02.html",
+   "first_collected": "2026-11-14",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11850,7 +12089,7 @@
    "source_url": "https://www.gwcf.or.kr/ko/culture-business/business-top/business.html?bbsId=BBSMSTR_000000000002\u0026nttId=55528\u0026pageIndex=1\u0026action=read",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/0259aef638.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11891,7 +12130,7 @@
    "source_url": "https://www.osan.go.kr/arts/bbs/view.do?mId=0601010000\u0026ptIdx=248\u0026bIdx=276864",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4e4ef5d4ae.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -11978,7 +12217,7 @@
    "source_url": "https://www.jfac.kr/notification/notice/20453?page=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/efbc4c6e8d.html",
    "first_collected": "2026-09-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-15",
    "needs_recheck": false,
    "original_checked_on": null
   }

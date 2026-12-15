@@ -21,6 +21,15 @@
 - [수집처](https://finecompany98-design.github.io/finecanvas-art/sources.html): 공고를 모으는 기관 목록
 - [홈](https://finecompany98-design.github.io/finecanvas-art/)
 
+## 질문으로 찾기 (질문형 정리 페이지, 지금 지원할 수 있는 공고만 먼저 보여준다)
+
+- [질문 목록](https://finecompany98-design.github.io/finecanvas-art/q/index.html)
+- [이번 달 마감하는 미술 공모는?](https://finecompany98-design.github.io/finecanvas-art/q/deadline-this-month.html)
+- [지역별(광역 시·도 17곳)](https://finecompany98-design.github.io/finecanvas-art/q/region/index.html): 예 https://finecompany98-design.github.io/finecanvas-art/q/region/seoul.html
+- [분야별(회화·공예·사진 등)](https://finecompany98-design.github.io/finecanvas-art/q/genre/index.html): 예 https://finecompany98-design.github.io/finecanvas-art/q/genre/painting.html
+- [레지던시](https://finecompany98-design.github.io/finecanvas-art/q/residency.html)
+- [전시 대관](https://finecompany98-design.github.io/finecanvas-art/q/rental.html)
+
 ## Optional
 
 - 상세 페이지 예: https://finecompany98-design.github.io/finecanvas-art/item/<id>.html (id는 contests.json의 id)

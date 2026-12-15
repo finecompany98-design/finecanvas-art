@@ -291,3 +291,31 @@ details.fg>summary span{margin:0}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;background:var(--accent-soft);border-radius:6px;padding:1px 6px;word-break:break-all}
 .facts dd code{background:none;padding:0}
 @media(min-width:720px){.doc{grid-template-columns:1fr 1fr}.doc .panel:last-child{grid-column:1/-1}}
+
+/* q/ 질문형 정리 페이지 */
+.q-h1{font-size:clamp(26px,6vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.03em;margin-bottom:6px}
+.q-sec .sec small{font-size:14px;font-weight:600;color:var(--muted);margin-left:4px}
+.q-note{margin:-6px 0 14px}
+.q-list{list-style:none;display:grid;gap:12px}
+.q-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.q-item.is-closed{opacity:.7}
+.q-item h3{font-size:17px;line-height:1.4;font-weight:600;letter-spacing:-.02em;margin:8px 0 4px}
+.q-item h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.q-item .org{font-size:14px;color:var(--muted)}
+.q-meta{margin-top:8px;font-size:13.5px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:4px 14px}
+.q-meta i{font-style:normal;color:var(--muted);margin-right:5px}
+.q-sum{margin-top:8px;font-size:14px;color:var(--ink2)}
+.q-links{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;font-weight:600}
+.q-links a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.q-idx{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.q-idx li{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;font-weight:600}
+.q-idx li:hover{border-color:var(--ink)}
+.q-idx a{flex:1}
+.q-idx b{color:var(--accent);font-size:14px;white-space:nowrap}
+.q-idx.q-big{grid-template-columns:1fr}
+.q-idx.q-big li{flex-direction:column;align-items:flex-start;gap:2px;padding:16px 18px}
+.q-idx.q-big a{font-size:17px}
+.q-idx.q-big span{font-size:13.5px;color:var(--muted);font-weight:500}
+@media(min-width:720px){.q-idx{grid-template-columns:repeat(3,1fr)}.q-idx.q-big{grid-template-columns:1fr 1fr}.q-list{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.q-idx{grid-template-columns:repeat(4,1fr)}}
+
