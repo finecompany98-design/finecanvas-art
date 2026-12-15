@@ -8,6 +8,8 @@ var TODAY=M.today||kstToday();
 function dn(s){var p=s.split('-');return Math.round(Date.UTC(+p[0],+p[1]-1,+p[2])/86400000)}
 var T=dn(TODAY);
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+/* 보안: 데이터에서 온 주소는 http/https만 링크로 쓴다(javascript: 등 차단). innerHTML에 들어가는 문자열은 모두 esc()를 거치거나 코드에 박힌 고정 문자열이다. */
+function safeUrl(u){return (typeof u==='string'&&/^https?:\/\//i.test(u.trim())&&!/[\x00-\x1f<>"\`\\]/.test(u))?u.trim():''}
 function diff(dl){return dn(dl)-T}
 function isExpired(it){return it.st==='closed'||(it.dl!=null&&diff(it.dl)<0)}
 function ddayText(it){
@@ -35,7 +37,7 @@ function card(it,unk){
   else if(!it.rg.length&&it.rn)b+='<span class="badge ok">지역 제한 없음</span>';
   if(it.dl==null&&!ex){if(it.rl)b+='<span class="badge ok">상시 모집</span>';else b+='<span class="badge need">마감일 확인 필요</span>'}
   if(it.stale&&it.st!=='closed')b+='<span class="badge need">수집 확인 필요</span>';
-  (unk||[]).forEach(function(k){if(UNK_LABEL[k])b+='<span class="badge need">'+UNK_LABEL[k]+'</span>'});
+  (Array.isArray(unk)?unk:[]).forEach(function(k){if(UNK_LABEL[k])b+='<span class="badge need">'+UNK_LABEL[k]+'</span>'});
   var meta='';
   if(it.rg.length)meta+='<span><i>지역</i>'+esc(it.rg.map(function(k){return L.region[k]}).join(', '))+'</span>';
   else if(it.rn)meta+='<span><i>지역</i>제한 없음</span>';
@@ -44,10 +46,10 @@ function card(it,unk){
   else if(it.fd.indexOf('mixed')>-1)meta+='<span><i>장르</i>복합·장르 무관</span>';
   if(it.fe)meta+='<span><i>출품료</i>'+esc((L.fee||{})[it.fe]||'')+'</span>';
   var dt=it.dl?it.dl+' 마감':(it.rl?'상시 모집':'마감일 확인 필요');
-  return '<article class="card'+(ex?' expired':'')+'"><a class="card-hit" href="'+BASE+'item/'+it.id+'.html"><div class="card-main"><div class="badges">'+b+'</div><h3>'+esc(it.t)+'</h3>'+
+  return '<article class="card'+(ex?' expired':'')+'"><a class="card-hit" href="'+BASE+'item/'+esc(it.id)+'.html"><div class="card-main"><div class="badges">'+b+'</div><h3>'+esc(it.t)+'</h3>'+
     (it.o?'<p class="org">'+esc(it.o)+'</p>':'')+(meta?'<p class="meta">'+meta+'</p>':'')+'</div>'+
     '<div class="card-dl"><div class="dday '+ddayCls(it)+'">'+esc(ddayText(it))+'</div><div class="date">'+esc(dt)+'</div></div></a>'+
-    '<div class="card-src">'+(it.u?'<a class="src-link" href="'+esc(it.u)+'" target="_blank" rel="noopener noreferrer">원문 공고 보기 ↗</a>':'')+'</div></article>';
+    '<div class="card-src">'+(safeUrl(it.u)?'<a class="src-link" href="'+esc(safeUrl(it.u))+'" target="_blank" rel="noopener noreferrer">원문 공고 보기 ↗</a>':'')+'</div></article>';
 }
 function byDeadline(a,b){
   var x=a.dl||'9999-99-99',y=b.dl||'9999-99-99';
@@ -70,7 +72,7 @@ function home(){
   document.getElementById('type-chips').innerHTML=typeOrder.filter(function(k){return cnt[k]}).map(function(k){
     return '<a class="chip" href="search.html?type='+k+'">'+esc(typeLabel(k))+' <b>'+cnt[k]+'</b></a>'}).join('');
   var soon=live.filter(function(i){return i.dl}).sort(byDeadline).slice(0,6);
-  document.getElementById('soon').innerHTML=soon.map(card).join('')||'<div class="empty">곧 마감되는 공고가 없어요.</div>';
+  document.getElementById('soon').innerHTML=soon.map(function(i){return card(i)}).join('')||'<div class="empty">곧 마감되는 공고가 없어요.</div>';
   opt(document.getElementById('q-region'),regionPairs);opt(document.getElementById('q-genre'),fieldPairs);
 }
 
@@ -117,7 +119,7 @@ function search(){
 
   /* 칩 만들기 */
   function mkOpts(box,k,pairs,single){
-    box.innerHTML=pairs.map(function(p){var id='o-'+k+'-'+p[0];
+    box.innerHTML=pairs.map(function(p){var id='o-'+esc(k)+'-'+esc(p[0]);
       return '<label class="opt"><input type="'+(single?'radio':'checkbox')+'" name="'+k+'" value="'+esc(p[0])+'" id="'+id+'"><span>'+esc(p[1])+'</span></label>'}).join('');
   }
   document.querySelectorAll('#filters .opts').forEach(function(box){
@@ -239,6 +241,7 @@ function search(){
     toUrl();
   }
   function change(fn){fn();st.n=30;render()}
+  $('f').addEventListener('submit',function(e){e.preventDefault()});   // CSP: 인라인 onsubmit 대신
   sync();render();
   /* 모바일: 값이 골라진 접이식 그룹은 펼쳐 둔다. PC(≥980)는 모두 펼침 */
   var wide=window.matchMedia&&window.matchMedia('(min-width:980px)').matches;

@@ -281,3 +281,13 @@ details.fg>summary span{margin:0}
 [hidden]{display:none!important}
 .dl-custom label{min-width:0}
 .dl-custom input[type=date]{min-width:0;padding:0 8px;font-size:14px}
+
+/* 데이터 이용 안내 */
+.doc{display:grid;gap:14px}
+.prose p,.prose li{font-size:15px;line-height:1.75}
+.prose ul{padding-left:20px;margin:6px 0}
+.prose li{margin:4px 0}
+.prose a{text-decoration:underline;text-underline-offset:3px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;background:var(--accent-soft);border-radius:6px;padding:1px 6px;word-break:break-all}
+.facts dd code{background:none;padding:0}
+@media(min-width:720px){.doc{grid-template-columns:1fr 1fr}.doc .panel:last-child{grid-column:1/-1}}
