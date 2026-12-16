@@ -30,7 +30,6 @@ var typeOrder=['contest','residency','grant','rental','exhibition','education','
 var UNK_LABEL={who:'신청 형태 확인 필요',genre:'장르 확인 필요',ben:'혜택 확인 필요',fee:'출품료 확인 필요',age:'나이 확인 필요',career:'경력 확인 필요'};
 function card(it,unk){
   var ex=isExpired(it), b='<span class="badge type">'+esc(typeLabel(it.ty))+'</span>';
-  if(it.st==='draft')b+='<span class="badge draft">검증 전</span>';
   if(it.st==='closed')b+='<span class="badge closed">마감</span>';
   else if(ex)b+='<span class="badge closed">마감</span>';
   if(!it.rg.length&&!it.rn)b+='<span class="badge need">지역 확인 필요</span>';
@@ -62,10 +61,9 @@ function home(){
   var live=ITEMS.filter(function(i){return !isExpired(i)});
   var week=live.filter(function(i){return i.dl&&diff(i.dl)<=7});
   var orgs={};live.forEach(function(i){if(i.o)orgs[i.o]=1});
-  var drafts=live.filter(function(i){return i.st==='draft'}).length;
   var need=live.filter(function(i){return i.stale}).length;
   document.getElementById('stats').innerHTML=
-   '<div class="stat"><div class="n">'+live.length+'<small>건</small></div><div class="l">지금 지원할 수 있는 공고'+(M.showDrafts?'<span class="s">검증 전 '+drafts+'건 포함</span>':'')+'</div></div>'+
+   '<div class="stat"><div class="n">'+live.length+'<small>건</small></div><div class="l">지금 지원할 수 있는 공고'+'</div></div>'+
    '<div class="stat hot"><div class="n">'+week.length+'<small>건</small></div><div class="l">이번 주(7일 안) 마감<span class="s">기준일 '+esc(TODAY)+'</span></div></div>'+
    '<div class="stat"><div class="n">'+Object.keys(orgs).length+'<small>곳</small></div><div class="l">공고를 낸 기관'+(need?'<span class="s">수집 확인 필요 '+need+'건</span>':'')+'</div></div>';
   var cnt={};live.forEach(function(i){cnt[i.ty]=(cnt[i.ty]||0)+1});
