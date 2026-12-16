@@ -319,3 +319,34 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 @media(min-width:720px){.q-idx{grid-template-columns:repeat(3,1fr)}.q-idx.q-big{grid-template-columns:1fr 1fr}.q-list{grid-template-columns:1fr 1fr}}
 @media(min-width:980px){.q-idx{grid-template-columns:repeat(4,1fr)}}
 
+
+/* 2026-12-16 mobile: keep header logo aspect ratio on narrow screens */
+@media(max-width:420px){
+ .brand{flex-shrink:0}
+ .brand img{flex-shrink:0;max-width:none}
+ .hd{padding-left:12px;padding-right:12px;gap:6px}
+ .nav{gap:4px}
+ .nav a,.store-link{padding-left:7px;padding-right:7px}
+}
+@media(max-width:359px){
+ .hd{padding-left:10px;padding-right:10px;gap:6px}
+ .nav{gap:4px}
+ .nav a{padding-left:6px;padding-right:6px;font-size:12px}
+ .store-link{padding-left:6px;padding-right:6px;font-size:12px}
+}
+@media(max-width:339px){
+ .hd{padding-left:6px;padding-right:6px;gap:5px}
+ .nav{gap:3px}
+ .nav a{padding-left:5px;padding-right:5px}
+ .store-link{padding-left:5px;padding-right:5px}
+}
+
+/* 2026-12-16 beta: hide header BETA badge where it overlaps the nav buttons (421-599px), keep logo ratio */
+@media(min-width:421px) and (max-width:599px){
+ .beta{display:none}
+ .brand{flex-shrink:0}
+ .brand img{flex-shrink:0;max-width:none}
+ .hd{padding-left:12px;padding-right:12px;gap:6px}
+ .nav{gap:5px}
+ .nav a,.store-link{padding-left:9px;padding-right:9px}
+}
