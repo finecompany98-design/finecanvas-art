@@ -3,11 +3,11 @@
   "name": "파인 공모 찾기 공개 데이터",
   "description": "한국 미술 공모전·레지던시·지원사업·대관 공고 모음(무료·비영리). 파인캔버스가 공식 공고에서 모은 요약이다.",
   "site_url": "https://finecompany98-design.github.io/finecanvas-art/",
-  "generated_at": "2026-12-19T12:56:08+09:00",
-  "reference_date": "2026-12-19",
-  "latest_collection": "2026-12-19",
-  "item_count": 74,
-  "open_count": 74,
+  "generated_at": "2026-12-22T13:03:57+09:00",
+  "reference_date": "2026-12-22",
+  "latest_collection": "2026-12-22",
+  "item_count": 83,
+  "open_count": 83,
   "subset": "open_now(지금 지원 가능)",
   "update_schedule": "매주 화·토 수집 후 약 13:00(KST)에 갱신",
   "license": "무료로 사용할 수 있다. 사용할 때 원문 공고 링크와 \"파인 공모 찾기\"(https://finecompany98-design.github.io/finecanvas-art/)를 출처로 밝혀 달라.",
@@ -54,284 +54,6 @@
   "original_checked_on": "사람이 원문을 직접 확인한 날(있을 때만, 없으면 null)"
  },
  "items": [
-  {
-   "id": "e55a0b3870",
-   "title": "2027 관악아트홀 전시실 기획대관사업 공모",
-   "organizer": "관악문화재단",
-   "type": "rental",
-   "type_label": "대관",
-   "status": "open",
-   "open_now": true,
-   "deadline": "2026-12-20",
-   "deadline_status": "date",
-   "rolling": false,
-   "apply_start": "2026-12-03",
-   "result_date": "2026-12-28",
-   "regions": [],
-   "regions_ko": [],
-   "region_scope": null,
-   "region_status": "needs_check",
-   "genres": [
-    "mixed"
-   ],
-   "genres_ko": [
-    "복합·장르 무관"
-   ],
-   "applicant_types": [
-    "individual",
-    "org"
-   ],
-   "career": [],
-   "age_min": null,
-   "age_max": null,
-   "born_after": null,
-   "born_before": null,
-   "age_basis_date": null,
-   "nationality": null,
-   "entry_fee": null,
-   "benefit_text": "전시실 대관료 전액 면제(셋업·철수일 포함), 설치 기자재 일부 지원, 홈페이지·SNS 홍보 지원. 작품 운송·설치·철수·보험은 선정자 부담.",
-   "benefit_tags": [
-    "promo"
-   ],
-   "summary": "관악아트홀 전시실(약 198㎡)에서 2027.1.18~2.28 총 3회차 전시를 열 시각예술 예술인(단체) 3건 이내 공모. 접수 2026-12-03~12-20 23:59, 구글폼 제출, 선정발표 12-28.",
-   "source_url": "https://www.gfac.or.kr/site/main/archive/post/2027-관악아트홀-전시실-기획대관사업-공모",
-   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e55a0b3870.html",
-   "first_collected": "2026-12-08",
-   "last_checked": "2026-12-19",
-   "needs_recheck": false,
-   "original_checked_on": null
-  },
-  {
-   "id": "0d05b8e44f",
-   "title": "2027 전시공간지원 작가공모",
-   "organizer": "아카이브 스페이스 JUNSIJANG",
-   "type": "exhibition",
-   "type_label": "전시 공모",
-   "status": "open",
-   "open_now": true,
-   "deadline": "2026-12-20",
-   "deadline_status": "date",
-   "rolling": false,
-   "apply_start": "2026-11-21",
-   "result_date": null,
-   "regions": [],
-   "regions_ko": [],
-   "region_scope": null,
-   "region_status": "needs_check",
-   "genres": [],
-   "genres_ko": [],
-   "applicant_types": [
-    "individual",
-    "team"
-   ],
-   "career": [],
-   "age_min": null,
-   "age_max": null,
-   "born_after": null,
-   "born_before": null,
-   "age_basis_date": null,
-   "nationality": null,
-   "entry_fee": null,
-   "benefit_text": "전시 공간 3주간 무상 지원(설치·철수 기간 별도 협의), 운영 협력·홍보, 기록·아카이브. 선정 5명(팀) 내외. 결과발표 2026년 12월 말 예정.",
-   "benefit_tags": [
-    "exhibit",
-    "promo"
-   ],
-   "summary": "아카이브 스페이스 JUNSIJANG이 2027년 전시 작가를 공모한다. 접수 2026-11-21~2026-12-20 24:00, 구글폼 접수. 선정 5명(팀) 내외에 전시 공간 3주 무상 지원.",
-   "source_url": "https://junsijang.com/notice/20261121",
-   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/0d05b8e44f.html",
-   "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
-   "needs_recheck": false,
-   "original_checked_on": null
-  },
-  {
-   "id": "24be017076",
-   "title": "2027년 관악아트홀 상반기 정기대관 공고 안내",
-   "organizer": "관악문화재단",
-   "type": "rental",
-   "type_label": "대관",
-   "status": "open",
-   "open_now": true,
-   "deadline": "2026-12-20",
-   "deadline_status": "date",
-   "rolling": false,
-   "apply_start": "2026-11-30",
-   "result_date": "2026-12-30",
-   "regions": [],
-   "regions_ko": [],
-   "region_scope": null,
-   "region_status": "needs_check",
-   "genres": [],
-   "genres_ko": [],
-   "applicant_types": [],
-   "career": [],
-   "age_min": null,
-   "age_max": null,
-   "born_after": null,
-   "born_before": null,
-   "age_basis_date": null,
-   "nationality": null,
-   "entry_fee": null,
-   "benefit_text": "관악아트홀 전시실 유료 대관(공고 이미지 요금표 참조).",
-   "benefit_tags": [],
-   "summary": "관악아트홀 공연장 및 전시실(1층, 약 200㎡) 2027년 상반기 정기대관. 접수 2026-11-30~12-20, 이메일 접수, 결과 12-30 예정(공고 제2026-114호).",
-   "source_url": "https://www.gfac.or.kr/site/main/archive/post/2027년-관악아트홀-상반기-정기대관-공고-안내",
-   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/24be017076.html",
-   "first_collected": "2026-12-08",
-   "last_checked": "2026-12-19",
-   "needs_recheck": false,
-   "original_checked_on": null
-  },
-  {
-   "id": "60bb4bf7cb",
-   "title": "2027년 노원문화재단 문화시설 상반기 정기대관 공고",
-   "organizer": "노원문화재단",
-   "type": "rental",
-   "type_label": "대관",
-   "status": "open",
-   "open_now": true,
-   "deadline": "2026-12-20",
-   "deadline_status": "date",
-   "rolling": false,
-   "apply_start": "2026-12-09",
-   "result_date": "2026-12-24",
-   "regions": [],
-   "regions_ko": [],
-   "region_scope": null,
-   "region_status": "needs_check",
-   "genres": [],
-   "genres_ko": [],
-   "applicant_types": [
-    "individual",
-    "org"
-   ],
-   "career": [],
-   "age_min": null,
-   "age_max": null,
-   "born_after": null,
-   "born_before": null,
-   "age_basis_date": null,
-   "nationality": null,
-   "entry_fee": null,
-   "benefit_text": "경춘선숲길 갤러리 1일 50,000원(부가세 별도, 감면 대상은 사전 확인), 문화공간 정담 무료. 대관가능 2027-01~06, 대관일 최대 2주(설치·철수 포함). 설치·철수·원상복구는 대관자 직접.",
-   "benefit_tags": [],
-   "summary": "경춘선숲길 갤러리(전시실 134.30㎡·야외무대)와 문화공간 정담(다목적실 62㎡) 2027년 1~6월 정기대관(공고 제2026-138호). 접수 2026-12-09~12-20 18:00 이메일, 심의 12-22, 결과 12-24.",
-   "source_url": "https://nowonarts.kr/channels/notice/posts/6537",
-   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/60bb4bf7cb.html",
-   "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
-   "needs_recheck": false,
-   "original_checked_on": null
-  },
-  {
-   "id": "9c4a62c47a",
-   "title": "제7회 아티스타트(ARTISTART) 전시 작가 공모",
-   "organizer": "KT\u0026G 상상마당",
-   "type": "exhibition",
-   "type_label": "전시 공모",
-   "status": "open",
-   "open_now": true,
-   "deadline": "2026-12-20",
-   "deadline_status": "date",
-   "rolling": false,
-   "apply_start": "2026-11-09",
-   "result_date": null,
-   "regions": [
-    "busan",
-    "ulsan",
-    "daegu",
-    "gyeongnam",
-    "gyeongbuk",
-    "jeonnam",
-    "jeonbuk",
-    "jeju"
-   ],
-   "regions_ko": [
-    "부산",
-    "울산",
-    "대구",
-    "경남",
-    "경북",
-    "전남",
-    "전북",
-    "제주"
-   ],
-   "region_scope": null,
-   "region_status": "listed",
-   "genres": [
-    "mixed"
-   ],
-   "genres_ko": [
-    "복합·장르 무관"
-   ],
-   "applicant_types": [
-    "individual"
-   ],
-   "career": [
-    "student"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "born_after": null,
-   "born_before": null,
-   "age_basis_date": null,
-   "nationality": null,
-   "entry_fee": null,
-   "benefit_text": "전시 2027.2.26~4.9. 신청서류 원문 제공 사항: '전시장 대관료 지원 / 설치 지원 / 홍보물 제작 지원 / 국내 아트페어 출전 지원', '우수작가 선정 시 상금 및 KT\u0026G 대치 갤러리 전시 기회 제공'(상금 금액 원문 없음). 발표 2027년 1월 중.",
-   "benefit_tags": [
-    "prize",
-    "exhibit",
-    "promo"
-   ],
-   "summary": "KT\u0026G 상상마당이 지역 미술대학 학부 졸업예정자 대상 전시 작가를 공모한다. 접수 2026-11-09~2026-12-20, 이메일 접수. 전시 2027-02-26~04-09.",
-   "source_url": "https://www.sangsangmadang.com/support/detail/374",
-   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9c4a62c47a.html",
-   "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
-   "needs_recheck": false,
-   "original_checked_on": null
-  },
-  {
-   "id": "9933748d6a",
-   "title": "2027년 서울문화재단-홍콩 WestK 예술가 레지던시 교류사업 참여예술가 공모",
-   "organizer": "서울문화재단 금천예술공장(협력: 홍콩 WestK)",
-   "type": "residency",
-   "type_label": "레지던시",
-   "status": "open",
-   "open_now": true,
-   "deadline": "2026-12-21",
-   "deadline_status": "date",
-   "rolling": false,
-   "apply_start": "2026-12-09",
-   "result_date": null,
-   "regions": [],
-   "regions_ko": [],
-   "region_scope": null,
-   "region_status": "needs_check",
-   "genres": [],
-   "genres_ko": [],
-   "applicant_types": [],
-   "career": [],
-   "age_min": null,
-   "age_max": null,
-   "born_after": null,
-   "born_before": null,
-   "age_basis_date": null,
-   "nationality": "KR",
-   "entry_fee": null,
-   "benefit_text": "서울문화재단: 왕복항공권(이코노미석), 체재비 인당 약 100만원 이내(참여예술가 소득으로 책정, 원천징수세액 징수 후 지급), 비자발급(약 3개월 체류 별도 비자). WestK: 레지던시 프로그램(숙박·스튜디오·전시장), 작품 판매·토크 프로그램·대학 연계…",
-   "benefit_tags": [
-    "studio"
-   ],
-   "summary": "금천예술공장 입주 경험 예술가(1기~16기) 4명을 홍콩 WestK(서구룡문화지구) 레지던시(2027-03-15~06-01, 약 12주, 마지막 3주 결과전시)에 파견하는 교류사업 공모. 접수 2026-12-09~12-21 16:00 마감, 영문 참여신청서(20p 이내)를 금천예술공장 대표메일로 제출. 결과발표 2027년 1월 초~중순(추후 개별 공지).",
-   "source_url": "https://www.sfac.or.kr/artspace/artspace/geumcheon_notice.do?cbIdx=975\u0026bcIdx=139180\u0026type=",
-   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9933748d6a.html",
-   "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
-   "needs_recheck": false,
-   "original_checked_on": null
-  },
   {
    "id": "0f3faaa18b",
    "title": "2027 예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
@@ -384,7 +106,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236214",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/0f3faaa18b.html",
    "first_collected": "2026-12-01",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -428,7 +150,7 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236239",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ae2bb87ba1.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -449,8 +171,12 @@
    "regions_ko": [],
    "region_scope": null,
    "region_status": "needs_check",
-   "genres": [],
-   "genres_ko": [],
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
    "applicant_types": [],
    "career": [],
    "age_min": null,
@@ -466,7 +192,7 @@
    "source_url": "https://www.wcf.or.kr/community/notice.php?tsort=4\u0026msort=23\u0026no=18563\u0026mode=detail",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/892ae52420.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -487,8 +213,12 @@
    "regions_ko": [],
    "region_scope": null,
    "region_status": "needs_check",
-   "genres": [],
-   "genres_ko": [],
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
    "applicant_types": [],
    "career": [],
    "age_min": null,
@@ -504,7 +234,107 @@
    "source_url": "https://www.wcf.or.kr/community/notice.php?tsort=4\u0026msort=23\u0026no=18582\u0026mode=detail",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/653d875936.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "8fd205fb45",
+   "title": "\u003c송곡 은행나무 창작마루\u003e 2027년 상반기 입주 크리에이터 모집 공고",
+   "organizer": "(재)아산문화재단",
+   "type": "residency",
+   "type_label": "레지던시",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2026-12-24",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-12-15",
+   "result_date": null,
+   "regions": [
+    "chungnam"
+   ],
+   "regions_ko": [
+    "충남"
+   ],
+   "region_scope": "residence",
+   "region_status": "listed",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [
+    "individual"
+   ],
+   "career": [],
+   "age_min": 19,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "1인 독립 창작실(23.13㎡) 및 성과 전시 공간 제공, 창작활동 지원금 1인당 300,000원. 입주기간 2027. 1. 5.~6. 30.(6개월).",
+   "benefit_tags": [
+    "grant",
+    "exhibit",
+    "studio"
+   ],
+   "summary": "아산문화재단 송곡 은행나무 창작마루 2층 창작실에 입주할 크리에이터 2명(1인 독립실)을 모집한다. 모집분야는 시각예술, 공예, 회화, 사진, 영상, 문학 등 창작과 전시가 가능한 모든 분야다. 2026년 기준 아산시 거주 만 19세 이상 창작자·예비 창작자가 대상이며, 접수는 2026-12-15부터 12-24 18:00까지 이메일로 받는다.",
+   "source_url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?tb_nm=tbl_common_notice\u0026m_mode=view\u0026pds_no=2026121517070053089743\u0026PageNo=1",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/8fd205fb45.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "0d245244e6",
+   "title": "신진작가 전시공모",
+   "organizer": "소요갤러리",
+   "type": "exhibition",
+   "type_label": "전시 공모",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2026-12-25",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": null,
+   "result_date": null,
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [
+    "painting"
+   ],
+   "genres_ko": [
+    "회화"
+   ],
+   "applicant_types": [],
+   "career": [
+    "emerging",
+    "student"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": "paid",
+   "benefit_text": "전시 공간 및 기본 시설 제공 / SNS 및 온라인채널 홍보 / 전시 관련 언론·문화예술 매체 연계 / 개인전 참여 기회 (100% 지원). 전시기간 27.02.02 ~ 02.27 (작품 설치 및 철수 기간 포함), 전시기간 약 3주.",
+   "benefit_tags": [
+    "exhibit",
+    "promo"
+   ],
+   "summary": "소요갤러리가 2027년 대학졸업 예정자 및 최근 2년 이내 졸업 작가를 대상으로 회화 분야 신진작가 전시공모를 진행한다. 신청기간 ~2026.12.25(금), 4명(선착순 마감), 전시기간 27.02.02~02.27. 참여비용 10만원.",
+   "source_url": "https://soyogallery.kr/모집-및-공고",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/0d245244e6.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -545,7 +375,7 @@
    "source_url": "https://www.artgy.or.kr/CU/CU0101M.aspx?mode=V\u0026boardid=cs_notice\u0026code=3035\u0026depth=a\u0026page=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/1e70b4c3f9.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -561,7 +391,7 @@
    "deadline_status": "date",
    "rolling": false,
    "apply_start": "2026-12-16",
-   "result_date": "2027-01-18",
+   "result_date": null,
    "regions": [],
    "regions_ko": [],
    "region_scope": null,
@@ -591,7 +421,7 @@
    "source_url": "https://www.museumhodu.com/forum/view/1575622",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/60f716bf19.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -638,7 +468,45 @@
    "source_url": "https://www.michuhol.go.kr/main/board/view.do?sq=371800\u0026board_code=board_1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/1504231382.html",
    "first_collected": "2026-12-05",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "52be1c27a1",
+   "title": "2027년 양산문화예술회관 상반기 제1차 수시대관 공고",
+   "organizer": "(재)양산문화재단",
+   "type": "rental",
+   "type_label": "대관",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2026-12-28",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-12-24",
+   "result_date": null,
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [],
+   "genres_ko": [],
+   "applicant_types": [],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "양산문화예술회관 전시실(269㎡) 잔여 대관가능일 104일, 대관가능기간 2027. 1. 1.~6. 30.",
+   "benefit_tags": [],
+   "summary": "양산문화예술회관(대공연장·전시실 269㎡)과 쌍벽루아트홀의 2027년 상반기 정기대관 이후 잔여일에 대한 제1차 수시대관이다. 2027년 1~3월 대관분은 2026-12-24 10:00부터 12-28 18:00까지, 4~6월 대관분은 12-24 10:00부터 2027-01-04 18:00까지 누리집에서 온라인으로 신청한다.",
+   "source_url": "https://www.ycf.or.kr/bbs/MNCOT003007M/detail/290",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/52be1c27a1.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -680,7 +548,47 @@
    "source_url": "https://www.ifac.or.kr/bbs/view.do?key=m2501152808232\u0026bbsSn=236253",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/891f8a35ce.html",
    "first_collected": "2026-12-19",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "9933748d6a",
+   "title": "[수정 공고] 2027년 서울문화재단-홍콩 WestK 예술가 레지던시 교류사업 참여예술가 공모",
+   "organizer": "서울문화재단 금천예술공장(협력: 홍콩 WestK)",
+   "type": "residency",
+   "type_label": "레지던시",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2026-12-30",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-12-09",
+   "result_date": null,
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [],
+   "genres_ko": [],
+   "applicant_types": [],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "서울문화재단: 왕복항공권(이코노미석), 체재비 인당 월 100만원(최대 300만원)(참여예술가 소득으로 책정, 원천징수세액 징수 후 지급), 비자발급(약 3개월 체류 별도 비자). WestK: 레지던시 프로그램(숙박·스튜디오·전시장), 작품 판매·토크 프로그램·대학…",
+   "benefit_tags": [
+    "studio"
+   ],
+   "summary": "금천예술공장 입주 경험 예술가(1기~16기) 4명을 홍콩 WestK(서구룡문화지구) 레지던시(2027-03-15~06-01, 약 12주, 마지막 3주 결과전시)에 파견하는 교류사업 공모. 2026-12-19 수정 공고로 접수 마감이 2026-12-21 16:00에서 2026-12-30 16:00으로 연장되었고, 체재비는 인당 월 100만원(최대…",
+   "source_url": "https://www.sfac.or.kr/artspace/artspace/geumcheon_notice.do?cbIdx=975\u0026bcIdx=139180\u0026type=",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9933748d6a.html",
+   "first_collected": "2026-12-12",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -731,7 +639,7 @@
    "source_url": "https://dcaf.or.kr/web/board.do?menuIdx=375\u0026bbsIdx=19221",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/dedcf765af.html",
    "first_collected": "2026-12-08",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -778,7 +686,7 @@
    "source_url": "https://www.ggcf.kr/boards/businessNotices/articles/21781",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/63bd50ce27.html",
    "first_collected": "2026-12-19",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -830,7 +738,7 @@
    "source_url": "https://www.dgfca.or.kr/article/NOTICE/detail/19905",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e0c33e9b06.html",
    "first_collected": "2026-12-15",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -889,7 +797,49 @@
    "source_url": "https://www.scas.kr/biz/detail/498",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/7c59bbfa40.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "3a44937b14",
+   "title": "2027년 상반기 계양아트갤러리 대관안내",
+   "organizer": "인천광역시 계양문화원",
+   "type": "rental",
+   "type_label": "대관",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2027-01-06",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-12-16",
+   "result_date": "2027-01-18",
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "계양아트갤러리(계양구청 1층 로비) 2027. 2. 11.~7. 28. 대관, 기본 7일(협의 후 최대 2주까지 연장). 대관 사용료 무료.",
+   "benefit_tags": [],
+   "summary": "계양문화원이 계양구청 1층 로비의 계양아트갤러리 2027년 상반기(2027-02-11~07-28) 대관자를 모집한다. 기본 7일 대관이고 대관 사용료는 무료다. 접수는 2026-12-16부터 2027-01-06까지 이메일로 받으며, 결과는 2027-01-18 예정이다.",
+   "source_url": "https://www.gyeyang.go.kr/open_content/main/bbs/bbsMsgDetail.do?msg_seq=15740\u0026bcd=board_4",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/3a44937b14.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -947,7 +897,7 @@
    "source_url": "https://gokams.or.kr/02_apply/introduction_view.aspx?Idx=2845",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/2e09d1b931.html",
    "first_collected": "2026-12-19",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -998,11 +948,54 @@
     "prize",
     "promo"
    ],
-   "summary": "한국화랑협회와 코엑스가 2027 화랑미술제 신진작가 특별전 ZOOM-IN Edition 8 참여작가를 공모한다. 공모기간은 2026-12-09~2027-01-08(마감 시각 미표기)이며 특별전 전시 참여·운송·설치·서평·아트토크와 대상 300만원 등 상금을 지원한다.",
+   "summary": "한국화랑협회와 코엑스가 2027 화랑미술제 신진작가 특별전 ZOOM-IN Edition 8 참여작가를 공모한다. 공모기간은 2026-12-09~2027-01-08 18:00(신청서 양식 기준, 페이지에는 날짜만 표기)이며 특별전 전시 참여·운송·설치·서평·아트토크와 대상 300만원 등 상금을 지원한다.",
    "source_url": "https://koreagalleries.or.kr/2027-%ed%99%94%eb%9e%91%eb%af%b8%ec%88%a0%ec%a0%9c-%ec%8b%a0%ec%a7%84%ec%9e%91%ea%b0%80-%ed%8a%b9%eb%b3%84%ec%a0%84-zoom-in-edition-8-%ec%9e%91%ea%b0%80-%ea%b3%b5%eb%aa%a8/",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/0f6b229154.html",
    "first_collected": "2026-12-19",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "bc30c49021",
+   "title": "2027년 성남아트센터 갤러리808 1차 수시대관 접수 안내",
+   "organizer": "성남문화재단",
+   "type": "rental",
+   "type_label": "대관",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2027-01-08",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-12-22",
+   "result_date": null,
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [],
+   "genres_ko": [],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "갤러리808 대관: 제1실 297㎡·제2실 297㎡·제3실 231㎡·전실 825㎡. 1일 대관료 제1·2실 216,000원, 제3실 168,000원, 전실 600,000원(VAT 포함 237,600원·184,800원·660,000원). 반입 1일·반출 1일 총 2일만…",
+   "benefit_tags": [
+    "exhibit"
+   ],
+   "summary": "성남아트센터 갤러리808(총 825㎡, 1~3실 또는 전실) 2027년 잔여일정 1차 수시대관(공고 제2026-151호). 공고 및 접수 기간 2026-12-22~2027-01-08, 온라인 또는 우편(소인일 기준) 접수, 심의 2027-01-13 예정, 승인 통보 2027-01-15 이후 개별 통보. 최소 10일 이상 신청.",
+   "source_url": "https://www.snart.or.kr/main/pst/view.do?pst_id=notice\u0026pst_sn=25128",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/bc30c49021.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1053,7 +1046,7 @@
    "source_url": "https://www.kofice.or.kr/www/bbs/view.do?mnucd=169\u0026scBbsMngSn=7\u0026bbsSn=55668",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f7b108e5ca.html",
    "first_collected": "2026-12-08",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1105,7 +1098,59 @@
    "source_url": "https://craftmuseum.seoul.go.kr/introduce/news_view/NTT_0000000459",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/69501adb9f.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "59aac376ea",
+   "title": "2027 지역문화예술 활동지원사업 공고",
+   "organizer": "(재)아산문화재단",
+   "type": "grant",
+   "type_label": "지원사업",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2027-01-10",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2027-01-04",
+   "result_date": null,
+   "regions": [
+    "chungnam"
+   ],
+   "regions_ko": [
+    "충남"
+   ],
+   "region_scope": "residence",
+   "region_status": "listed",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "지원금: 신진형 개인 5,000천 원 이내·단체 6,000천 원 이내, 전문형 개인 6,000천 원 이내·단체 10,000천 원 이내, 생활예술형 단체 3,000천 원 이내, 다년도형 단체 10,000천 원 이내. 선정자 전원 온라인(홈페이지·SNS) 홍보 지원.",
+   "benefit_tags": [
+    "grant",
+    "promo"
+   ],
+   "summary": "아산문화재단이 지역 예술인·예술단체의 창작 활동을 지원하는 2027 지역문화예술 활동지원사업을 공고한다. 지원 유형은 신진형·전문형(개인·단체), 생활예술형·다년도형(단체)이며 시각·무용·연극·음악·다원·문학 분야를 포함한다. 공고기간은 2026-12-21부터 2027-01-10까지이고, 접수는 2027-01-04부터 01-10 18:00까지 이메일로만…",
+   "source_url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?tb_nm=tbl_common_notice\u0026m_mode=view\u0026pds_no=202612211753371007889625\u0026PageNo=1",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/59aac376ea.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1154,7 +1199,7 @@
    "source_url": "https://www.jfac.kr/notification/notice/20712",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/11e6ec5384.html",
    "first_collected": "2026-12-19",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1205,7 +1250,206 @@
    "source_url": "https://www.uctf.or.kr/board/bid/view/202411384092",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/54f0fbbfd0.html",
    "first_collected": "2026-12-19",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "8afda9fdf0",
+   "title": "2027년 충북문화재단 문화예술지원사업 공모",
+   "organizer": "충북문화재단",
+   "type": "grant",
+   "type_label": "지원사업",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2027-01-13",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2027-01-04",
+   "result_date": null,
+   "regions": [
+    "chungbuk"
+   ],
+   "regions_ko": [
+    "충북"
+   ],
+   "region_scope": "either",
+   "region_status": "listed",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "창작집중지원(시각예술, 단체) 1년차 20백만 원 이내·2년차 30백만 원 이내 / 시각예술창작기획지원(개인) 15백만 원(정액) / 국제교류지원(단체) 8~10백만 원 / 청년예술지원(개인) 3~6백만 원 / 예술창작활동지원 시각 A유형 개인 3~4백만 원·단체…",
+   "benefit_tags": [
+    "grant"
+   ],
+   "summary": "(재)충북문화재단 공고 제2026-211호. 2027년 충북문화재단 문화예술지원사업을 1~3차 공모로 나눠 받으며, 시각예술은 창작집중지원(시각예술, 단체), 시각예술창작기획지원(개인, 15백만 원 정액), 국제교류지원, 청년예술지원, 예술창작활동지원(A·B유형)에 포함된다. NCAS 온라인 접수 마감은 1차 2027-01-13, 2차…",
+   "source_url": "https://www.cbfc.or.kr/home/sub.php?menukey=6441\u0026mod=view\u0026no=2554824",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/8afda9fdf0.html",
+   "first_collected": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "f37337df89",
+   "title": "2027 지역문화예술육성지원사업 공고",
+   "organizer": "(재)경남문화예술진흥원",
+   "type": "grant",
+   "type_label": "지원사업",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2027-01-15",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-12-21",
+   "result_date": null,
+   "regions": [
+    "gyeongnam"
+   ],
+   "regions_ko": [
+    "경남"
+   ],
+   "region_scope": "residence",
+   "region_status": "listed",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": "KR",
+   "entry_fee": null,
+   "benefit_text": "경상남도에서 문화예술을 기반으로 하는 창작활동 및 작품 발표 활동에 소요되는 직접경비 일부 지원. 지원기간 2027. 3 ~ 12월. 창작 기반 개인 3백만원 정액·단체 5백만원 정액, 창작 실연 개인 5백만원 정액·단체 6백만원~1천만원 이내.",
+   "benefit_tags": [
+    "grant"
+   ],
+   "summary": "경남문화예술진흥원 공고 제2026-324호. 기초문화예술 창작지원으로 도내 전문예술인 및 전문예술단체의 창작활동 및 작품 발표 활동 직접경비 일부를 지원한다. 창작 기반(경력 5년 미만) 개인 3백만 원·단체 5백만 원, 창작 실연(경력 5년 이상) 개인 5백만 원·단체 6백만~1천만 원. 담당분야에 시각(개인)·시각(단체)이 있다. 신청…",
+   "source_url": "https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_7\u0026wr_id=2268",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f37337df89.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "762bca793d",
+   "title": "2027년 한 뼘 갤러리 공간지원사업 상반기 모집 공고",
+   "organizer": "천안문화재단",
+   "type": "exhibition",
+   "type_label": "전시 공모",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2027-01-17",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-12-28",
+   "result_date": "2027-01-29",
+   "regions": [
+    "chungnam"
+   ],
+   "regions_ko": [
+    "충남"
+   ],
+   "region_scope": "either",
+   "region_status": "listed",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "지원내용: 전시공간 및 기본 시설 무료 제공, 전시 홍보 협조(재단 누리집 및 SNS, 보도자료 등), 전시 홍보물 제작 지원(현수막 또는 시트커팅, 키오스크, 페트배너 등), 서북갤러리 전시 연계프로그램 운영을 위한 물품 지원(가용예산 범위 내), 전시 운영 관련…",
+   "benefit_tags": [
+    "exhibit",
+    "promo"
+   ],
+   "summary": "천안문화재단이 삼거리 갤러리(237㎡)와 서북 갤러리(152㎡) '한 뼘 갤러리'의 2027년 상반기(2027. 3.~7.) 정기대관 참여자를 모집하는 공간지원사업이다. 전시공간과 기본 시설을 무료로 제공하고 주 1회 개인 또는 단체 전시를 지원한다. 공고기간 2026-12-21~2027-01-17, 접수는 2026-12-28~2027-01-17 이메일로…",
+   "source_url": "https://www.cfac.or.kr/bbs/board.php?bo_table=biz\u0026wr_id=892",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/762bca793d.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "05e95c4c81",
+   "title": "[2026-189호] 2027년 천안예술의전당 문화센터 1층 전시실 상반기 정기대관 공고",
+   "organizer": "천안문화재단",
+   "type": "rental",
+   "type_label": "대관",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2027-01-17",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2026-12-28",
+   "result_date": "2027-01-26",
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "천안예술의전당 문화센터 1층 전시실(492㎡, 145평, 부재물 공간) 대관, 대관기간 2027년 02월~08월(02월 16일~08월 01일). 대관료 평일·토·일·공휴일 14만원(1일 기준), 부속시설사용료는 별도 책정된 사항 없음·대관료에 냉난방비 포함. 대관료…",
+   "benefit_tags": [],
+   "summary": "천안문화재단이 천안예술의전당 문화센터 1층 전시실(492㎡)의 2027년 상반기(2027-02-16~08-01) 정기대관을 모집한다. 공고기간 2026-12-21~2027-01-17, 접수는 2026-12-28~2027-01-17 23:59 이메일로 받으며, 승인통보는 2027-01-26 예정이다. 대관료는 1일 14만원(토·일·공휴일)이다.",
+   "source_url": "https://www.cfac.or.kr/bbs/board.php?bo_table=biz\u0026wr_id=894",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/05e95c4c81.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1253,7 +1497,7 @@
    "source_url": "https://chunman.or.kr/art/contest",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f0856dbf3e.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1307,7 +1551,7 @@
    "source_url": "https://jncf.or.kr/jact/Board/50216/detailView.do",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/1691a8c2dc.html",
    "first_collected": "2026-12-15",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1354,7 +1598,7 @@
    "source_url": "https://www.gokams.or.kr/02_apply/introduction_view.aspx?Idx=2839",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4b9a9c1070.html",
    "first_collected": "2026-11-24",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1405,7 +1649,160 @@
    "source_url": "https://www.gjcf.or.kr/cf/Board/87439/detailView.do",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/966626e500.html",
    "first_collected": "2026-12-15",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "bcb03d1d96",
+   "title": "2027년 원로예술인지원(원로예술아카이빙지원) 공고",
+   "organizer": "강원문화재단",
+   "type": "grant",
+   "type_label": "지원사업",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2027-01-25",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2027-01-11",
+   "result_date": "2027-02-19",
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [
+    "mixed",
+    "curating"
+   ],
+   "genres_ko": [
+    "복합·장르 무관",
+    "기획·큐레이팅"
+   ],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "지원규모 25백만원(정액지원) / 4건 선정(적격자 없을 경우 선정하지 않거나, 재공고). 원로예술인의 예술적 생애 및 작품세계에 대한 조사·연구, 자료 수집·정리, 아카이빙 전시 개최 및 도록 제작에 소요되는 직접 사업비 지원. 지원기간 2027년 3월~12월.",
+   "benefit_tags": [
+    "grant",
+    "exhibit",
+    "promo"
+   ],
+   "summary": "강원문화재단 공고 제2026-149호. 기획자(개인 또는 단체)가 도내 강원 원로예술인의 예술적 생애와 작품세계를 조사·연구하고 아카이빙 전시 및 도록 제작을 추진하는 사업을 지원한다. 기획 분야에 시각이 포함되며 25백만 원(정액지원), 4건 선정. 접수 2027-01-11 9시 ~ 01-25 18시, 국가문화예술지원시스템 온라인.",
+   "source_url": "https://www.gwcf.or.kr/ko/culture-business/business.html?bbsId=BBSMSTR_000000000002\u0026nttId=56917\u0026pageIndex=1\u0026action=read",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/bcb03d1d96.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "740bafd4ce",
+   "title": "2027년도 전문예술단체 정기예술활동지원 공모",
+   "organizer": "강원문화재단",
+   "type": "grant",
+   "type_label": "지원사업",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2027-01-25",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2027-01-11",
+   "result_date": null,
+   "regions": [
+    "gangwon"
+   ],
+   "regions_ko": [
+    "강원"
+   ],
+   "region_scope": "residence",
+   "region_status": "listed",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "연례사업 발표(발간, 전시, 공연 등)를 위한 직접사업비. 정액제: 문학 5백만원, 그 외 8백만원. 사업기간 2027년 3월~12월.",
+   "benefit_tags": [
+    "grant",
+    "exhibit"
+   ],
+   "summary": "강원문화재단 공고 제2026-146호. 7년·7회 이상 정기적인 연례활동(정기 전시 등)을 추진한 강원특별자치도 소재 전문예술단체의 연례사업 발표(발간·전시·공연 등) 직접사업비를 지원한다. 지원분야에 시각예술이 포함되고, 문학 5백만 원, 그 외 8백만 원 정액. 접수 2027-01-11 09:00 ~ 01-25 18:00…",
+   "source_url": "https://www.gwcf.or.kr/ko/culture-business/business.html?bbsId=BBSMSTR_000000000002\u0026nttId=56914\u0026pageIndex=1\u0026action=read",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/740bafd4ce.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "17db802f1f",
+   "title": "2027년도 전문예술지원사업 모집 공고",
+   "organizer": "강원문화재단",
+   "type": "grant",
+   "type_label": "지원사업",
+   "status": "open",
+   "open_now": true,
+   "deadline": "2027-01-25",
+   "deadline_status": "date",
+   "rolling": false,
+   "apply_start": "2027-01-11",
+   "result_date": null,
+   "regions": [
+    "gangwon"
+   ],
+   "regions_ko": [
+    "강원"
+   ],
+   "region_scope": "residence",
+   "region_status": "listed",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "예술작품 창작·제작 및 발표활동 지원. 개인 창작활동지원금 1인 신청·선정(차등 지원), 단체 규모별 지원.",
+   "benefit_tags": [
+    "grant"
+   ],
+   "summary": "강원문화재단 공고 제2026-147호. 도내 전문예술단체 및 전문예술인의 창작활동과 지속적인 예술활동 지원을 위한 2027년도 전문예술지원사업 공모. 지원분야 문학·시각·음악·연극·무용·전통·예술일반, 개인 최대 1,200만 원·단체 최고 2,000만 원(공연 분야). 접수 2027-01-11 ~ 01-25 18:00, 국가문화예술지원시스템 온라인.",
+   "source_url": "https://www.gwcf.or.kr/ko/culture-business/business.html?bbsId=BBSMSTR_000000000002\u0026nttId=56915\u0026pageIndex=1\u0026action=read",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/17db802f1f.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1446,7 +1843,7 @@
    "source_url": "https://www.cwcf.or.kr/rental/rental_view.asp?skey=\u0026sword=\u0026BCATE=BD00021\u0026BSUBCATE=\u0026place_idx=\u0026page=1\u0026idx=24049\u0026bidx=86",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/3f14779314.html",
    "first_collected": "2026-12-08",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1491,7 +1888,7 @@
    "source_url": "https://www.cwcf.or.kr/rental/rental_view.asp?BCATE=BD00021\u0026page=1\u0026idx=23976\u0026bidx=83",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/67d5a43e75.html",
    "first_collected": "2026-11-17",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1572,58 +1969,7 @@
    "source_url": "https://gokams.or.kr/02_apply/introduction_view.aspx?Idx=2846",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/b5eaa53b97.html",
    "first_collected": "2026-12-19",
-   "last_checked": "2026-12-19",
-   "needs_recheck": false,
-   "original_checked_on": null
-  },
-  {
-   "id": "8afda9fdf0",
-   "title": "2027년 충북문화재단 문화예술지원사업 공모",
-   "organizer": "충북문화재단",
-   "type": "grant",
-   "type_label": "지원사업",
-   "status": "open",
-   "open_now": true,
-   "deadline": "2027-02-26",
-   "deadline_status": "date",
-   "rolling": false,
-   "apply_start": "2027-01-04",
-   "result_date": null,
-   "regions": [
-    "chungbuk"
-   ],
-   "regions_ko": [
-    "충북"
-   ],
-   "region_scope": "either",
-   "region_status": "listed",
-   "genres": [
-    "mixed"
-   ],
-   "genres_ko": [
-    "복합·장르 무관"
-   ],
-   "applicant_types": [
-    "individual",
-    "org"
-   ],
-   "career": [],
-   "age_min": null,
-   "age_max": null,
-   "born_after": null,
-   "born_before": null,
-   "age_basis_date": null,
-   "nationality": null,
-   "entry_fee": null,
-   "benefit_text": "창작집중지원(시각예술, 단체) 1년차 20백만 원 이내·2년차 30백만 원 이내 / 시각예술창작기획지원(개인) 15백만 원(정액) / 국제교류지원(단체) 8~10백만 원 / 청년예술지원(개인) 3~6백만 원 / 예술창작활동지원 시각 A유형 개인 3~4백만 원·단체…",
-   "benefit_tags": [
-    "grant"
-   ],
-   "summary": "(재)충북문화재단 공고 제2026-211호. 2027년 충북문화재단 문화예술지원사업을 1~3차 공모로 나눠 받으며, 시각예술은 창작집중지원(시각예술, 단체), 시각예술창작기획지원(개인, 15백만 원 정액), 국제교류지원, 청년예술지원, 예술창작활동지원(A·B유형)에 포함된다. NCAS 온라인 접수 마감은 1차 2027-01-13, 2차…",
-   "source_url": "https://www.cbfc.or.kr/home/sub.php?menukey=6441\u0026mod=view\u0026no=2554824",
-   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/8afda9fdf0.html",
-   "first_collected": "2026-12-19",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1664,7 +2010,7 @@
    "source_url": "https://www.yeosu.go.kr/www/govt/news/notify/new_notifys/new_notify?idx=80661\u0026mode=view",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d4b63aac6c.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1708,7 +2054,7 @@
    "source_url": "https://culture.gangseo.seoul.kr/gsfc/bbs/BMSR00040/view.do?boardId=1113\u0026menuNo=800117",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d0c1a0f195.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1750,7 +2096,7 @@
    "source_url": "https://cjkcm.org/sub.php?code=99\u0026mode=view\u0026no=578",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/9f035c1846.html",
    "first_collected": "2026-11-10",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1842,7 +2188,7 @@
    "source_url": "https://www.haeundae.go.kr/board/view.do?boardId=BBS_0000110\u0026menuCd=DOM_000000101011003002\u0026paging=ok\u0026startPage=1\u0026dataSid=3176603",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d0caeb5fc8.html",
    "first_collected": "2026-10-31",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1889,7 +2235,7 @@
    "source_url": "https://www.gunpocf.or.kr/cf/ntt/nttView/BBS001?bbsId=BBS001\u0026nttNo=4258",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/771c7ce9c0.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -1980,7 +2326,7 @@
    "source_url": "https://www.efac.or.kr/page08/sub01.php?type=view\u0026uid=5247",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/a3ff10c6fd.html",
    "first_collected": "2026-09-08",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2023,7 +2369,7 @@
    "source_url": "https://www.uac.or.kr/newuac/community/community_11D.php?NUMBER=1481",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/7efd224ab6.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2061,7 +2407,7 @@
    "source_url": "https://www.jnfac.or.kr/art/board/62/16753",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/1f8351c032.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2104,7 +2450,7 @@
    "source_url": "https://www.uac.or.kr/newuac/community/community_11D.php?NUMBER=1501",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/84db423067.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2145,7 +2491,7 @@
    "source_url": "https://www.gunpocf.or.kr/cf/ntt/nttView/BBS001?bbsId=BBS001\u0026nttNo=4536",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e1551325bc.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2197,7 +2543,7 @@
    "source_url": "https://www.sjcf.or.kr/bbsctt/view.do?bbscttSn=2605280002\u0026key=2111060065",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ec74798983.html",
    "first_collected": "2026-10-06",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2303,7 +2649,7 @@
    "source_url": "https://www.yongsanculture.or.kr/site/main/archive/post/2027-용산문화재단-복합문화공간-상반기-수시대관-공고",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/8fd5a81400.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2328,6 +2674,7 @@
    "genres_ko": [],
    "applicant_types": [
     "individual",
+    "team",
     "org"
    ],
    "career": [],
@@ -2344,7 +2691,7 @@
    "source_url": "https://www.gncaf.or.kr/ko/community/notice?a=view\u0026id=505",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4e7df7bb79.html",
    "first_collected": "2026-12-01",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2387,7 +2734,7 @@
    "source_url": "https://www.uac.or.kr/newuac/community/community_11D.php?NUMBER=1522",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/7335e26ac9.html",
    "first_collected": "2026-11-07",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2428,7 +2775,7 @@
    "source_url": "https://www.geojeart.or.kr/bbs/bbs_view.asp?idx=1117\u0026bd_code=D110",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d316337834.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2469,7 +2816,7 @@
    "source_url": "https://www.gunpocf.or.kr/cf/ntt/nttView/BBS001?bbsId=BBS001\u0026nttNo=4930",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f78014631e.html",
    "first_collected": "2026-12-15",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2514,7 +2861,7 @@
    "source_url": "https://www.gunpocf.or.kr/cf/ntt/nttView/BBS001?bbsId=BBS001\u0026nttNo=4711",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f8d4a10a9a.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2557,7 +2904,7 @@
    "source_url": "https://www.mfac.or.kr/communication/notice_all_view.jsp?sc_b_code=BOARD_1207683401\u0026sc_type=1\u0026pk_seq=9212",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ff6207451b.html",
    "first_collected": "2026-10-31",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2599,7 +2946,7 @@
    "source_url": "https://www.kdac.or.kr/board/read?boardManagementNo=1\u0026boardNo=4531\u0026level=2\u0026menuNo=2",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/af8083df65.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2622,7 +2969,11 @@
    "region_status": "needs_check",
    "genres": [],
    "genres_ko": [],
-   "applicant_types": [],
+   "applicant_types": [
+    "individual",
+    "team",
+    "org"
+   ],
    "career": [],
    "age_min": null,
    "age_max": null,
@@ -2637,7 +2988,7 @@
    "source_url": "https://www.jeju.go.kr/jejuculture/news/notice.htm?act=view\u0026seq=2042160",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/751713abd8.html",
    "first_collected": "2026-11-21",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2677,7 +3028,7 @@
    "source_url": "https://artscenter.junggu.ulsan.kr/05_Menu/01_view.do?prcValue=663\u0026idxInPage=1\u0026pageIndex=1",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f260f1fc92.html",
    "first_collected": "2026-12-15",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2720,7 +3071,45 @@
    "source_url": "https://yfac.kr/main/contents.do?proc_type=view\u0026a_num=48342159\u0026b_num=10234",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ecb5695e0b.html",
    "first_collected": "2026-12-08",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "0d1df7292f",
+   "title": "2027년 상반기 울산 북구 문화예술회관 수시대관 신청 안내",
+   "organizer": "울산광역시 북구 문화예술회관",
+   "type": "rental",
+   "type_label": "대관",
+   "status": "open",
+   "open_now": true,
+   "deadline": null,
+   "deadline_status": "rolling",
+   "rolling": true,
+   "apply_start": "2026-12-21",
+   "result_date": null,
+   "regions": [],
+   "regions_ko": [],
+   "region_scope": null,
+   "region_status": "needs_check",
+   "genres": [],
+   "genres_ko": [],
+   "applicant_types": [],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "1층 전시실(169㎡, 09:00~18:00) 등 2027. 1. 16.~6. 30. 수시대관.",
+   "benefit_tags": [],
+   "summary": "울산 북구 문화예술회관 1층 전시실(169㎡)과 공연장 등의 2027년 상반기(2027-01-16~06-30) 수시대관을 안내한다. 접수는 2026-12-21부터 대관 완료시까지 방문 또는 이메일로 받으며, 선착순 접수에 따라 일정이 바뀔 수 있다. 마감일은 원문에 없다.",
+   "source_url": "https://www.bukgu.ulsan.kr/art/BBS_002Article.mo?nttId=1070",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/0d1df7292f.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2764,7 +3153,7 @@
    "source_url": "http://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB\u0026context=NTIS\u0026method=selectOfrNotAncmt\u0026methodnm=selectOfrNotAncmtRegst\u0026homepage_pbs_yn=Y\u0026subCheck=Y\u0026not_ancmt_se_code=01,04,05\u0026not_ancmt_mgt_no=76796",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d0a8f611d6.html",
    "first_collected": "2026-12-19",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2802,7 +3191,7 @@
    "source_url": "https://www.ydpcf.or.kr/postview.do?bid=1\u0026pid=2899",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e77b22de61.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2823,8 +3212,12 @@
    "regions_ko": [],
    "region_scope": null,
    "region_status": "needs_check",
-   "genres": [],
-   "genres_ko": [],
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
    "applicant_types": [],
    "career": [],
    "age_min": null,
@@ -2834,13 +3227,13 @@
    "age_basis_date": null,
    "nationality": null,
    "entry_fee": null,
-   "benefit_text": "우진문화공간 갤러리(65평) 유료 대관: 대관비(VAT 포함) 1주 385,000원/2주 770,000원, 승인일부터 15일 이내 대관료 30% 납부. 오픈 당주 목요일~종료 익주 수요일.",
+   "benefit_text": "유료 대관(대관료 부과).",
    "benefit_tags": [],
    "summary": "우진문화공간 갤러리가 2027년 전시 수시대관 신청을 받는다. 원문 '수시로 접수 가능'. 유료 대관(1주 385,000원, VAT 포함).",
    "source_url": "http://www.woojin.or.kr/sub/06_sub_01.html?class_name=6\u0026action=read\u0026bbs_seq=1550",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4410b8015b.html",
    "first_collected": "2026-12-15",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2878,7 +3271,58 @@
    "source_url": "https://www.ansanart.com/web/contents/ansanart0502.do?id=288\u0026schM=view",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f949205d58.html",
    "first_collected": "2026-12-15",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
+   "needs_recheck": false,
+   "original_checked_on": null
+  },
+  {
+   "id": "02366ae77b",
+   "title": "[2026-323호] 2026 동남아트센터 상반기 수시 대관(전시홀) 모집",
+   "organizer": "(재)경남문화예술진흥원",
+   "type": "rental",
+   "type_label": "대관",
+   "status": "open",
+   "open_now": true,
+   "deadline": null,
+   "deadline_status": "rolling",
+   "rolling": true,
+   "apply_start": "2026-12-21",
+   "result_date": null,
+   "regions": [
+    "gyeongnam"
+   ],
+   "regions_ko": [
+    "경남"
+   ],
+   "region_scope": null,
+   "region_status": "listed",
+   "genres": [
+    "mixed"
+   ],
+   "genres_ko": [
+    "복합·장르 무관"
+   ],
+   "applicant_types": [
+    "individual",
+    "org"
+   ],
+   "career": [],
+   "age_min": null,
+   "age_max": null,
+   "born_after": null,
+   "born_before": null,
+   "age_basis_date": null,
+   "nationality": null,
+   "entry_fee": null,
+   "benefit_text": "시설 및 구축 장비 무료 사용, 동남아트센터 누리집 및 정보전달장치 내 홍보물 게시, 시설 내 홍보물 지정 게시대 이용. 대관료 무료. 대관기간 16건(대관 가능 일정표 참고).",
+   "benefit_tags": [
+    "promo"
+   ],
+   "summary": "경남문화예술진흥원 공고 제2026-323호. 동남아트센터 전시홀의 2027년도 상반기 수시대관 16건 모집. 대관내용 전시·공연·융복합 등 문화예술활동, 대관료 무료, 연 1회 최대 6일. 공고기간 2026-12-21부터 충족 시까지. 동남아트센터 누리집 온라인 사전 접수.",
+   "source_url": "https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_7\u0026wr_id=2267",
+   "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/02366ae77b.html",
+   "first_collected": "2026-12-22",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2919,7 +3363,7 @@
    "source_url": "https://bcf.or.kr/base/board/read?boardManagementNo=27\u0026boardNo=152804\u0026menuLevel=2\u0026menuNo=8",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/d7cc15362f.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -2964,7 +3408,7 @@
    "source_url": "https://jjcf.or.kr/main/inner.php?sMenu=F1100\u0026mode=view\u0026no=22908",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/0840ac1625.html",
    "first_collected": "2026-12-08",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3011,7 +3455,7 @@
    "source_url": "https://www.ysfac.or.kr/user/board/view.php?board_code=announcement\u0026sq=8098",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/fcbf6ca24d.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3052,7 +3496,7 @@
    "source_url": "https://www.gcf.or.kr/main/pst/view.do?pst_id=recruit\u0026pst_sn=4737",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/f646d99b60.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3093,7 +3537,7 @@
    "source_url": "https://www.gcf.or.kr/main/pst/view.do?pst_id=recruit\u0026pst_sn=5747",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/8bdad32c02.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3137,7 +3581,7 @@
    "source_url": "https://www.we-art.co.kr/bbs/board.php?bo_table=project\u0026wr_id=29",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/bf87f5fe2c.html",
    "first_collected": "2026-12-15",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3162,6 +3606,7 @@
    "genres_ko": [],
    "applicant_types": [
     "individual",
+    "team",
     "org"
    ],
    "career": [],
@@ -3178,7 +3623,7 @@
    "source_url": "https://www.gncaf.or.kr/ko/community/notice?a=view\u0026id=349",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/fa18e2db6a.html",
    "first_collected": "2026-10-24",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3216,7 +3661,7 @@
    "source_url": "https://www.ycf.or.kr/bbs/MNCOT003007M/detail/197",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/e9318e4d73.html",
    "first_collected": "2026-10-27",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3258,7 +3703,7 @@
    "source_url": "https://www.wcf.or.kr/community/notice.php?tsort=4\u0026msort=23\u0026no=18581\u0026mode=detail",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/ac9b4d4093.html",
    "first_collected": "2026-10-20",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3299,7 +3744,7 @@
    "source_url": "https://jcac.kr/jcac/w2_1/16",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/7391dd3c1a.html",
    "first_collected": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3346,7 +3791,7 @@
    "source_url": "https://www.caci.or.kr/community/notice/144210",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/4cf827706b.html",
    "first_collected": "2026-10-17",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3387,7 +3832,7 @@
    "source_url": "https://www.pccf.or.kr/bbs/view.do?key=2603050021\u0026pstSn=2606290012",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/54ae7ed511.html",
    "first_collected": "2026-10-13",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   },
@@ -3428,7 +3873,7 @@
    "source_url": "https://www.pccf.or.kr/bbs/view.do?key=2603050021\u0026pstSn=2612140003",
    "detail_url": "https://finecompany98-design.github.io/finecanvas-art/item/bac07be985.html",
    "first_collected": "2026-12-15",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "needs_recheck": false,
    "original_checked_on": null
   }
